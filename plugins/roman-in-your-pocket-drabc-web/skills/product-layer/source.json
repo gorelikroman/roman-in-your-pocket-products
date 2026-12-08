@@ -1,0 +1,24 @@
+{
+  "repository": "gorelikroman/doktorabc-web-ds",
+  "commit": "290feefb",
+  "synced": "2026-12-08",
+  "watch": [
+    "docs/design-handbook",
+    "docs/product"
+  ],
+  "copies": {
+    "docs/product/README.md": "knowledge/README.md",
+    "docs/product/flows.md": "knowledge/flows.md",
+    "docs/product/screens.md": "knowledge/screens.md",
+    "docs/product/data/screens.json": "knowledge/screens.json",
+    "docs/product/markets.md": "knowledge/markets.md",
+    "docs/product/glossary.md": "knowledge/glossary.md",
+    "docs/design-handbook/05-design-rules.md": "knowledge/design-rules.md",
+    "docs/design-handbook/04-component-list.md": "knowledge/components.md",
+    "packages/ui/tokens/tokens.json": "knowledge/tokens.json",
+    "docs/design-handbook/09a-system-decisions.md": "knowledge/system-decisions.md",
+    "docs/design-handbook/01-figma-map.md": "knowledge/figma-map.md",
+    "COMPONENT-MAP.md": "knowledge/component-map.md",
+    "docs/design-handbook/12-pm-prompt-guide.md": "knowledge/prompt-guide.md"
+  }
+}

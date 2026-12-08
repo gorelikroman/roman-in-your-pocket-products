@@ -5,10 +5,10 @@
 > Only the product owner edits this file; builds and reviews propose changes.
 >
 > **Names:** Dr.ABC Application · Dr.ABC app · DoktorABC app · DoktorABC mobile · doktorabc-mobile ·
-> dr-abc-ui · "мобильное приложение Dr.ABC" · Figma file "Dr.ABC Application" — every name people
+> dr-abc-ui · drabc-app-ds · "мобильное приложение Dr.ABC" · Figma file "Dr.ABC Application" — every name people
 > use for this product in requests. The DoktorABC **website** and **Reboost** are different products.
 >
-> Product owner: Roman · Design system owner: Roman · Last updated: 2026-11-15 ·
+> Product owner: Roman · Design system owner: Roman · Last updated: 2026-12-08 ·
 > Decisions log: `design-decisions.md` (this folder)
 >
 > **This layer is the handbook** — there is no separate one. Rules describe the decided target
@@ -19,6 +19,18 @@
 >
 > Reading order — **build:** §5 → §4 → §2 → §9 → §6 · **review:** §6 → §5 → `design-decisions.md` →
 > §10 · **spec:** §5 → §3 → `design-decisions.md` §8 · **test:** §6 → §3 (formats) → §10.
+
+## 0. Source of truth
+
+- **Rules and decisions: this layer.** `product.md` and `design-decisions.md` are written here and
+  are the handbook; there is no other. A decision here wins over the Figma kit and over the code.
+- **Values: Figma.** The variables and styles of the kit library `cu7GVLBrTiJUVxo4F9AhSL`; the
+  numbers quoted in §2 are a snapshot, the variable wins.
+- **Components, code and Storybook: `gorelikroman/drabc-app-ds`.** `knowledge/` holds copies of its
+  component map, README, conventions and token export; `source.json` records the commit. When that
+  repository is available, read it and trust it over the copies.
+- **Refreshing the copies:** Roman in your Pocket `scripts/sync_pack.py
+  plugins/roman-in-your-pocket-drabc-app --source ../drabc-app-ds`, run in the products repository.
 
 ## 1. The product
 
@@ -55,11 +67,12 @@ The truth lives in the Figma file; the skill reads it and never invents values.
 
 | Source | Link / path | Notes |
 |---|---|---|
-| Component library (design) | Figma file "Dr.ABC Application", key `3GnJD8QN587Y912O3F15Cx` — kit pages 🎨 Foundations `3066:2191` · 🧩 UI KIT `3073:2191` · 🧬 Molecules `3097:2191` · 🏗 Organisms `3097:2192` · Templates `3097:2193` | the only source of components; kit ids in `design-decisions.md` §3 |
+| Component library (design) | Figma library file "Ui-kit-Application-drABC", key `cu7GVLBrTiJUVxo4F9AhSL` — pages 🎨 Foundations `0:1` · 🧩 UI KIT `7:2` · 🧬 Molecules `7:3` · 🏗 Organisms `7:4` · 📐 Templates `7:5` | the only source of components, published as a library, with Code Connect for the 71 kit components; every component with its node: `knowledge/component-map.md`. This layer's edition of 2026-11-15 still listed the kit as pages of the screens file (`3066:2191` … `3097:2193`): the kit ids in `design-decisions.md` §3 are those older ones, see §10 |
+| Product design files | Figma file "Dr.ABC Reorder — Screens" (in older notes "Dr.ABC Application"), key `3GnJD8QN587Y912O3F15Cx` — page `Ready for Dev \| Phase 3` (`0:1`): the working section and the Jira-linked section, two rows below | every screen of the app; it uses the kit as a library |
 | Design tokens | Figma variables: `primitives` · `category` (9 modes) · `semantic` (mode `light`) · `dimensions` · `copy` (STRING, modes `de` default / `en`) | `legacy · …` collections are not used |
-| Token export for code | `briefs/app-design-system/dev-handoff/` (TS, CSS, DTCG JSON); reference page https://claude.ai/artifact/UbEhvgCias67ZyGQEgkinL | exported 2026-11-03 |
-| Component code | RN kit `dr-abc-ui` (Expo 54); the app `doktorabc-mobile` | the app's i18n keys are the source of copy keys; code not synced after 2026-11-03 |
-| Component docs / Storybook | `dr-abc-ui` Storybook 9 (runs locally, no hosted URL) | |
+| Token export for code | `drabc-app-ds` `scripts/figma-tokens-export.json` → `npm run tokens` → `src/tokens/generated.ts` (never edited by hand); copy of the export: `knowledge/tokens.json` | 88 semantic colours, 9 verticals, 30 text styles, spacing, radius, border width. Exported 2026-11-03 by `briefs/app-design-system/dev-handoff/build.mjs` (TS, CSS, DTCG JSON); reference page https://claude.ai/artifact/UbEhvgCias67ZyGQEgkinL |
+| Component code | repository `gorelikroman/drabc-app-ds`, package `dr-abc-ui` (React Native, Expo 54; private, not published to a registry): `import { ThemeProvider, Button } from 'dr-abc-ui'`; the app itself is `doktorabc-mobile` | how to install and use: `knowledge/using-the-kit.md`; how a component is written: `knowledge/code-conventions.md`; the app's i18n keys are the source of copy keys. Precedence: decision (this layer) > Figma kit > code |
+| Component docs / Storybook | Storybook 9 in `drabc-app-ds`: `npm run storybook` → http://localhost:6106 (web, React Native Web); `npm run storybook:ondevice` on a phone. No hosted URL recorded | entries `Components/<Code name>` (72 components), `Templates/…` (whole screens), foundations stories (colours, type, spacing, icons) |
 | Icon set | `Icon/*` components on 🧩 UI KIT; outline, monochrome | icon tiles (`IconTile`) only where the kit component has them (`NavMenu`, `NotificationCard`); list rows use a bare icon |
 | Working section | page `Ready for Dev \| Phase 3` (`0:1`) → section „Ready for review“ `3168:4410` | edit and build here; `copy` mode `en` |
 | Jira-linked section | same page → section `4292:24466` (READY TO DEV) | Jira tickets link to its frames: **never delete or recreate a frame**; updated only by replacing frame contents from the working section; `copy` mode `de` |
@@ -425,7 +438,7 @@ system-UI reference screens (lock screen, Dynamic Island, push, share sheet, sys
 frames prefixed `System reference · `; they follow the OS, not this system) · hidden „· OLD“ frames
 (kept, never copied).
 
-## 9. Working in Figma
+## 9. Working in the design file
 
 1. Build or edit only in the working section `3168:4410`. Never in `4292:24466`.
 2. Start from the nearest existing screen of the same shell (§5) and from kit components.
@@ -477,7 +490,15 @@ colours, radii and names on loose layers of the working section only):
   is right, the block goes at the next sync.
 - Layout bugs visible only in German: Plan row link shows „Change“ instead of „Ändern“ (static
   instance property), Category FAQ question overlaps the answer.
-- Code (`dr-abc-ui`) is not synced with any decision after 2026-11-03.
+- Code (`dr-abc-ui`, repository `drabc-app-ds`): in sync with the Figma kit as of 2026-11-17 except the gaps
+  in the Notes column of `knowledge/component-map.md` (its README, 2026-11-28); not checked against the
+  decisions of this layer since.
+- The kit moved out of the screens file into the library file `cu7GVLBrTiJUVxo4F9AhSL` (after 2026-11-15; the
+  component map read the library on 2026-11-17). The kit
+  node ids in `design-decisions.md` §3 and in older reviews are from the screens file; current ids are in
+  `knowledge/component-map.md`. Not yet re-verified in Figma for this layer (2026-12-08).
+- `drabc-app-ds` `AGENTS.md` §5 says in-app copy is in the du-form; this layer decides formal Sie (CPY-1,
+  hard rule 13). The layer wins; the repository's reminder needs the owner's correction.
 
 **Open questions for the owner** (numbered in `design-decisions.md`; Q1–Q7, Q9 and Q12 were
 answered on 2026-11-15, Q8 on 2026-11-17): Home

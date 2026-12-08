@@ -14,6 +14,11 @@
       "name": "roman-in-your-pocket-drabc-app",
       "source": "./plugins/roman-in-your-pocket-drabc-app",
       "description": "Dr.ABC Application (mobile app) product layer for Roman in your Pocket"
+    },
+    {
+      "name": "roman-in-your-pocket-drabc-web",
+      "source": "./plugins/roman-in-your-pocket-drabc-web",
+      "description": "DoktorABC Web (order funnel and My Account) product layer for Roman in your Pocket, with the product knowledge base and a screen-design skill"
     }
   ]
 }

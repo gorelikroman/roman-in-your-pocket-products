@@ -1,0 +1,21 @@
+name: check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  packs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: gorelikroman/roman-in-your-pocket
+          path: .critic
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Every pack follows the pack standard
+        run: python3 .critic/scripts/check_pack.py .

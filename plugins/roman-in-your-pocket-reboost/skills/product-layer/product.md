@@ -6,7 +6,7 @@
 > **Names:** Reboost · reboost · Reboost UI Kit · beluga-ds · reboost-ui · reboost-checkout ·
 > helfy-platform-storybook — every name people use for this product in requests.
 >
-> Product owner: Roman · Design system owner: Roman · Last updated: 2026-11-27 ·
+> Product owner: Roman · Design system owner: Roman · Last updated: 2026-12-08 ·
 > Decisions log: `design-decisions.md` (this folder, a snapshot).
 
 ## 0. Source of truth — read this first
@@ -15,18 +15,24 @@ This layer is a **portable summary**. The canonical source is the Reboost design
 the `gorelikroman/beluga-ds` repository (`docs/design-handbook/`, captured from the live Figma
 2026-09-07; typography decided 2026-09-15; spacing 2026-09-28; My Account 2026-09-27 … 10-05).
 This summary was taken from beluga-ds commit `849f214f` on 2026-11-27 (handbook last changed
-2026-10-05). `source.json` in this folder records the commit; `scripts/sync_reboost.py` in the
-products repository compares it with beluga-ds and refreshes the layer.
+2026-10-05). `source.json` in this folder records the commit; Roman in your Pocket `scripts/sync_pack.py`
+compares it with beluga-ds and refreshes the layer.
 
 - **When the beluga-ds repository is available** (the working directory, or a clone): read
   the handbook files named below and trust them over this summary. If they disagree, the
   handbook wins; point out the drift so this layer gets refreshed.
 - **When it is not** (the desktop app, claude.ai, another repository): work from this file and
   `design-decisions.md`; say "Product: Reboost (summary layer, beluga-ds@849f214f)".
-- **Refreshing this layer:** `python3 scripts/sync_reboost.py --beluga <path>` (products
-  repository) replaces `design-decisions.md` with the new `09-decisions.md`, records the commit,
-  bumps the version and lists the handbook chapters that changed; then update the prose of this
-  file for those chapters.
+- **Refreshing this layer:** Roman in your Pocket `scripts/sync_pack.py
+  plugins/roman-in-your-pocket-reboost --source ../beluga-ds`, run in the products repository
+  (its README has the full command), replaces `design-decisions.md` with the
+  new `09-decisions.md`, refreshes the copies in `knowledge/`, records the commit, bumps the version
+  and lists the handbook chapters that changed; then update the prose of this file for those
+  chapters.
+- **`knowledge/` holds full copies** of the chapters this summary is taken from: `figma-map.md`
+  (01), `tokens.md` (02), `components.md` (04), `design-rules.md` (05), `typography.md` (13),
+  `patterns.md` (15), `spacing.md` (16). When a value or a node id is needed, read the copy, not
+  this summary.
 - **Inside beluga-ds, chapter 20 binds the critic** (`20-design-critic-binding.md`, 2026-10-05):
   the project log is `09-decisions.md` — never create a `design-decisions.md` there and never run
   the bootstrap of the review method; the yardstick order is `05` §8 → `05` §4b + `09` → `15` →
@@ -90,7 +96,7 @@ the same handbook. `refero-design` is for tasks with no Reboost pattern, never p
 | Source | Where | Notes |
 |---|---|---|
 | Component library (Figma) | "🇺🇸 UI KIT - reboost", file key `BvhK4O1XjvVipAAS7yZ1h3`, page `🧩 UI Kit` (`167:972`) | 224 components; the `Archive` page is not a source; "UX/UI Redesign" library variables are prohibited |
-| Product Figma files | funnel `42dzqhSYu8TNmywyhJJfOR` (page `✅ READY TO DEV`), questionnaires `OscW6YOfVFHkhDVHUYR2Ro`, My Subscription `v39wDgVX92yl64SGbrpQEa`, Settings / My Account `kdVxqJLPU5UaZoiAKIudlF`, **My Account ALL** `cG25dEPqZo1coNEABUAIAk` (page `fo Review PM` `1:4`: mobile + desktop pairs, the PM board, blockers), review collection `vdFkmYUE5h0ndTS9pfc2k8` | map: `docs/design-handbook/01-figma-map.md` |
+| Product design files | funnel `42dzqhSYu8TNmywyhJJfOR` (page `✅ READY TO DEV`), questionnaires `OscW6YOfVFHkhDVHUYR2Ro`, My Subscription `v39wDgVX92yl64SGbrpQEa`, Settings / My Account `kdVxqJLPU5UaZoiAKIudlF`, **My Account ALL** `cG25dEPqZo1coNEABUAIAk` (page `fo Review PM` `1:4`: mobile + desktop pairs, the PM board, blockers), review collection `vdFkmYUE5h0ndTS9pfc2k8` | map: `docs/design-handbook/01-figma-map.md` |
 | Design tokens | `packages/ui/src/styles/globals.css` (+ `typography.css`, `fonts.css`); Figma collections 01 Primitives, 02 Semantic, 03 Sizing, 04 Category | "source of truth = Figma Variables"; snapshot in `02-tokens.md` |
 | Component code | `@sml-hub/reboost-ui` (`packages/ui`), `@sml-hub/reboost-checkout` (`packages/checkout`), GitHub Packages | consuming: `CONSUMING.md`; code rules: `AGENTS.md` |
 | Component docs | Storybook `apps/storybook` (`pnpm storybook`, port 6006); no deployed URL | groups: Primitives, Molecules, Domain, Commerce, Foundations, Questionnaire, Pilot Screens, Handoff / Checkout |
@@ -109,13 +115,13 @@ primitives or hex):
 | Canvas and surfaces | `surface/background` (warm cream), `surface/card`, `surface/muted`, `surface/accent`, `surface/brand`, `surface/brand-subtle`, `surface/inverse` |
 | Text | `text/main` (dark forest green, not black), `text/secondary`, `text/tertiary`, `text/disabled`, `text/heading`, `text/brand` |
 | Borders | `border/main` (warm hairline), `border/input`, `border/selected`, `border/focus` |
-| Spacing | `padding-*` and `gap-*` 3xs…5xl = 2 · 4 · 6 · 8 · 12 · 16 · 20 · 24 · 32 · 40 · 48 (gap 6xl 64); ≥ 768 px the large steps grow (the `03 Sizing` Mobile / Desktop mode); off-ladder values (5, 9, 10, 14, 18, 28, 30, 36, 60) do not exist. Which gap goes between two neighbours: §6 · Spacing between neighbours |
+| Spacing | `padding-*` and `gap-*` 3xs…5xl = 2 · 4 · 6 · 8 · 12 · 16 · 20 · 24 · 32 · 40 · 48 (gap 6xl 64); ≥ 768 px the large steps grow (the `03 Sizing` Mobile / Desktop mode); off-ladder values (5, 9, 10, 14, 18, 28, 30, 36, 60) do not exist. Which gap goes between two neighbours: §5 · Spacing between neighbours |
 | Type | role styles from `13-typography-roles-and-patterns.md` (`Heading/Title`, `Heading/Lead`, `Heading/Heading` 22, `Display/Stat`, `Body/Body`, `Body/Caption`, `Body/Legal`, `UI/Button`, `UI/Option`, `UI/Input`, …); code classes `ds-*` |
 | Radii | `radius/*` 3xs…2xl = 2 · 4 · 6 · 8 · 12 · 16 · 20 · 24, `full`; cards r = 16 |
 | Elevation | `shadow/xs` focus · `sm` resting cards · `md` popovers · `lg` dialogs and sheets · `xl` toasts |
 | Tap target | `tap/min` |
 
-## 3. Visual character (what makes a screen "ours")
+### Visual character (what makes a screen "ours")
 
 - A warm base: cream canvas, near-white cards, warm borders and greys; body text dark green.
 - Brand = forest green + sage; gold only for accent captions. No lavender, no 3D art, no photo
@@ -130,7 +136,7 @@ primitives or hex):
 - The only "loud" screen allowed is the trust / welcome screen.
 - Source: `05-design-rules.md` §4.
 
-## 4. Voice and terms
+## 3. Voice and terms
 
 - Headings are an action or a promise, not a section name ("Almost done — review and
   consent", not "Legal Consent"); the subtitle never repeats the breadcrumb.
@@ -155,7 +161,7 @@ primitives or hex):
   photo of your ID". Stable: "Select photo" / "Take photo" (in that order), "I agree —
   continue", "Go back" / "Quit questionnaire".
 
-## 5. Components — when to use which
+## 4. Components — when to use which
 
 Full catalogue: `04-components.md` (Figma node ids, properties) and `COMPONENT-MAP.md`
 (Figma → code). Selection rules: `05-design-rules.md` §5.
@@ -186,7 +192,7 @@ Full catalogue: `04-components.md` (Figma node ids, properties) and `COMPONENT-M
 | Edit vs navigate | pencil = edit in place; chevron = navigate | |
 | Icon button | `Button size="icon"` in code; `Core/IconButton` in Figma | a Button emulating an icon button |
 
-## 6. Patterns
+## 5. Patterns
 
 Assembly: **one shell per screen → blocks → atoms**, each slot with a named type role and kit
 component (`15-pattern-library.md`, `15-patterns.json`). Archetype anatomy confirmed on 85
@@ -211,7 +217,7 @@ action** (Popup: context card on `surface/accent` → one sentence on consequenc
 reversibility → options with consequence captions → primary + ghost; reversible = green,
 red only for irreversible) · **account forms** (one card, floating labels, locked values as
 KeyValue with 🔒 ⓘ, "(Optional)" in the label) · **empty state** · **breakscreen** (a fact
-screen; see §9 on its two dominants).
+screen; see §10 on its two dominants).
 
 **My Account** (`17`, `18`, `19`): mobile → desktop porting keeps sticky bars and buttons out
 of the auto-layout body (pinned to the viewport bottom, column-wide), snackbars float at the
@@ -252,7 +258,7 @@ Invariants: **inner gap ≤ outer gap**; one container, one relation (split mixe
 desktop use the same variable, never a bigger token "because it is wider"; an icon or button next
 to text keeps 12 for long content.
 
-## 7. Hard rules (blocking for Reboost)
+## 6. Hard rules (blocking for Reboost)
 
 From `05-design-rules.md` §8, `AGENTS.md` and the policies; a violation is `debt` with no
 `context` exception.
@@ -264,7 +270,7 @@ From `05-design-rules.md` §8, `AGENTS.md` and the policies; a violation is `deb
 4. Every text layer uses a role style from `13-typography-roles-and-patterns.md`; bare text,
    Poppins and Inter are prohibited; text inside buttons, options and tabs keeps its `UI/*`
    style. Code: typography only via `ds-*` classes.
-5. Radii only from `radius/*` (code: `rounded-xl` / `rounded-2xl` banned — but see §9).
+5. Radii only from `radius/*` (code: `rounded-xl` / `rounded-2xl` banned — but see §10).
 6. At most one solid-primary button and one Title (H1) per screen — and no other competing
    dominant (owner decision 2026-09-26): anything as loud as the dominant is blocking.
 7. Every input and dropdown has a label; a placeholder is not a label.
@@ -283,7 +289,7 @@ required states (loading / error / empty / success); weak desktop coverage; no a
 image; no name on an icon button; line length outside 40–70; a centered element hanging in
 nothing; more than 5 text styles on one screen; an element "not from here".
 
-## 8. Motion register
+## 7. Motion register
 
 - Register: **restrained** — "every transition explains an interaction; no decorative 'wow'
   motion" (`figma-agent-skills/reboost-doctrine.md`).
@@ -295,7 +301,39 @@ nothing; more than 5 text styles on one screen; an element "not from here".
   entrance, never fade dark into white; reduced motion = instant swap + 200 ms copy fade; input
   locked during the transition.
 
-## 9. Known drift and open questions
+## 8. Tolerated exceptions (summary)
+
+The handbook keeps no separate exceptions table; an accepted exception is recorded in the row of
+`design-decisions.md` it belongs to. Accepted by the owner so far:
+
+- My Account, ID-verification card: the identity illustration binds the primitive
+  `color/lavender/600` — against hard rule 2 and the "no lavender" character (§2). This card only.
+
+Everything else that deviates is drift or an open question (§10), not an exception.
+
+## 9. Working in the design file
+
+From `01-figma-map.md` §4–§5 (copy: `knowledge/figma-map.md`) and the repository's skills; inside
+beluga-ds the skills `reboost-mockup` and `prd-to-figma` carry out these steps.
+
+1. Build on the PM's **own page** in the file the work belongs to (funnel `42dzqhSYu8TNmywyhJJfOR`,
+   questionnaires `OscW6YOfVFHkhDVHUYR2Ro`). Never build in `✅ READY TO DEV`: only the
+   design-system owner moves work there, after review. `Archive` is not a source.
+2. Start from the nearest reference screen in `✅ READY TO DEV` (`knowledge/figma-map.md` §2–§3).
+3. Every screen is two frames side by side: `… / mobile / …` (375) and `… / desktop / …` (920 for
+   checkout, 1440 for pages with a sidebar or marketing content; 1240 in My Account).
+4. On the frame set the modes: `04 Category` = the category (or `Reboost`), `03 Sizing` = `Mobile`
+   or `Desktop`.
+5. Only instances from the "🇺🇸 UI KIT - reboost" library. A new component needs the design-system
+   owner's approval; what is missing is listed in the report, not drawn by hand. Variables of the
+   "UX/UI Redesign" library are prohibited.
+6. Bind colours to `02 Semantic` variables, gaps and paddings to `03 Sizing`, radii to `radius/*`,
+   text to the role styles (§6, hard rules 2–5).
+7. Frame names: `{StepCode} / {platform} / {variant}` — `Checkout / desktop / medication`; the
+   mobile and desktop frames differ only in the `platform` segment. Rename only the layers a
+   developer will reference.
+
+## 10. Known drift and open questions
 
 The critic reports these as `decision-needed` or as known debt, not as new findings on every
 screen. Canonical list: `09-decisions.md` (open questions) and `07-staleness-report.md`.
@@ -338,7 +376,7 @@ rule or the universal one:
   inside sheets (Q72); ID-verification result states not drawn; Lab results position and click
   behaviour; the identity illustration is not a kit component and lavender has no semantic token
   (the ID card binds the primitive `color/lavender/600`, against hard rule 2 and the "no lavender"
-  character of §3 — an owner-accepted exception for this card).
+  character of §2 · Visual character — an owner-accepted exception for this card, §8).
 - Spacing (`16` §7): label over value 0 or 4; accordions and step timelines; the stat exception
   binds the primitive `space/24` (against `02-tokens.md`); `05` §3 contradicts invariant 1 and
   awaits an edit. Gap conformance on 2026-09-28: 79 % (kit 57 %, My Account 78 %, funnel 86 %,
