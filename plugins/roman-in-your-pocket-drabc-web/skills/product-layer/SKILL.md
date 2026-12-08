@@ -20,6 +20,8 @@ layer (Roman in your Pocket `SKILL.md` · Product layers):
 - `knowledge/components.md` — the component list with props
 - `knowledge/component-map.md` — every component: code ↔ Figma node in the kit ↔ Storybook
 - `knowledge/figma-map.md` — the two Figma files: which page holds what, where new work starts
+- `knowledge/figma-registry.md` — every page and section of both Figma files with its node id (read from live Figma)
+- `knowledge/storybook-map.md` — every Storybook entry: its stories, story file, component source and kit node; how to open Storybook
 - `knowledge/system-decisions.md` — every decision with its reason, counts and contrast figures
 - `knowledge/prompt-guide.md` — how to phrase a request (for product managers)
 

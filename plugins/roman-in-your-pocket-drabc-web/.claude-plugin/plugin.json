@@ -1,6 +1,6 @@
 {
   "name": "roman-in-your-pocket-drabc-web",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "DoktorABC Web (order funnel and My Account) product layer for Roman in your Pocket: design system sources, tokens, components, patterns, voice, hard rules, decisions log, and the product knowledge base (flows, screens, markets).",
   "author": {
     "name": "gorelikroman"
