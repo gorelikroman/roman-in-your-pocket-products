@@ -2,22 +2,31 @@
 
 # Two Figma files
 
-| File | Key | Role |
-|---|---|---|
-| Mirror of production | `acBPwzARlQjfBAWNSjEoM7` | every production screen 1:1, by topic page and scenario. Read only. Structure: below. |
-| UI kit `UI-kit-funnel` | `qZpbkYHxqKXrXhAxiXDBkz` | the design system: variables, styles, components, example screens. New work starts here. |
+> Checked against the live files on **2026-12-08** (pages, sections, components, variables,
+> styles). Every page and section with its node id: [01b-figma-registry.md](figma-registry.md),
+> generated from Figma. Every screen and state: [../product/screens.md](screens.md).
+> Every kit component: [COMPONENT-MAP.md](component-map.md). Storybook:
+> [21-storybook-map.md](storybook-map.md).
+>
+> Only these two files are known to this repository. A Figma project folder cannot be listed
+> by the tools used here, so a file nobody named is not in this map.
+
+| File | Name in Figma | Key | Role |
+|---|---|---|---|
+| Mirror of production | `Funnel from Production` | `acBPwzARlQjfBAWNSjEoM7` | every production screen 1:1, by topic page and scenario. Read only. Structure: below. |
+| UI kit | `UI kit funnel` | `qZpbkYHxqKXrXhAxiXDBkz` | the design system: variables, styles, components, example screens. New work starts here. |
 
 ## UI kit file (built 2026-12-01 by script from `packages/ui/tokens/figma-variables.json`)
 
-| Page | What is on it |
-|---|---|
-| `00 · Start here` | what the file is, ten rules, where the rest lives |
-| `01 · Foundations` | colour roles (Semantic variables), type roles (text styles), spacing, radius, shadow |
-| `02 · Components` | shelves: Icons (37 components), Actions (Button, 72 variants), Forms (10 sets), Feedback (14), Layout (8), Commerce (19), Account (11). 63 sets and single components in all; the full list with node ids is [COMPONENT-MAP.md](component-map.md) |
-| `03 · Screens` | example screens built only from kit components: Choose treatment, Shipping (DE, UK), Thank you, My orders, Order details at 375; Shipping at 1440 |
-| `Playground` | empty; new work starts here |
+| Page | Node | What is on it |
+|---|---|---|
+| `00 · Start here` | `0:1` | the frame `Start here` `8:2`: what the file is, ten rules, where the rest lives |
+| `01 · Foundations` | `3:2` | three boards: `Colour` `8:32` (Semantic variables), `Typography` `8:249` (text styles), `Spacing, radius, shadow` `8:357` |
+| `02 · Components` | `3:3` | seven shelves, one frame each: `Icons` `4:7` (37 components), `Actions` `4:121` (Button, 72 variants), `Forms` `5:3` (10), `Feedback` `5:214` (14), `Layout` `6:26` (8), `Commerce` `6:137` (19), `Account` `7:50` (11). 63 sets and single components besides the icons; the full list with node ids is [COMPONENT-MAP.md](component-map.md) |
+| `03 · Screens` | `3:4` | example screens built only from kit components: Choose treatment `9:66`, Shipping DE `9:133` and UK `9:238`, Thank you `9:320`, My orders `9:358`, Order details `9:417` at 375; Shipping at 1440 `9:488` |
+| `Playground` | `3:5` | empty; new work starts here |
 
-Variables: `Primitives` (53 colours, hidden from pickers), `Semantic` (48 colour roles, aliases),
+Variables: `Primitives` (53 colours, hidden from pickers), `Semantic` (47 colour roles, aliases),
 `Size` (32: space, radius, size). Text styles: 15 roles. Effect styles: `shadow/xs … sticky`.
 Paint styles: `gradient/primary`, `primary-hover`, `careplus`, `careplus-text`.
 
@@ -64,6 +73,8 @@ Rules:
 | `——— MARKETS & SYSTEM ———` | `376:27` | divider | |
 | `15 · Markets FR / CH / UK` | `376:28` | Markets | |
 | `16 · System screens` | `376:29` | Shared loader / 404 / 500, Common, Cookie banner & headers | |
+| `R1 · Typography review · before / after` | `443:2` | six `TY-R1 · … · before \| after` pairs: Shipping, Thank-you, Choose treatment, My orders, Order details, Contact. Evidence for the type decisions, not production | |
+| `R2 · Radius, borders, green text · before / after` | `454:2` | three `SYS-R2 · … · before \| after` pairs: Shipping, My Account personal data, My orders. Evidence for the system decisions, not production | |
 | `——— SERVICE ———` | `376:30` | divider | |
 | `Assets · icons` | `13:4` | icon vectors | |
 | `zz · capture tool (do not edit)` | `13:2` | builder `13:3`, scripts `397:2` (flow page → scenario section), `398:32049` (tidy sections) | |

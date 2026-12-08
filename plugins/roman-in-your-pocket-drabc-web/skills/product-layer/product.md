@@ -51,11 +51,11 @@
 
 | Source | Link / path | Notes |
 |---|---|---|
-| Component library (design) | Figma `UI-kit-funnel`, key `qZpbkYHxqKXrXhAxiXDBkz` | variables, text styles, components, example screens; page by page: `knowledge/figma-map.md`; each component's node: `knowledge/component-map.md` |
-| Product design files | Figma mirror of production, key `acBPwzARlQjfBAWNSjEoM7` | every production screen 1:1, read only; each screen and state with its link: `knowledge/screens.md`, by flow: `knowledge/flows.md` |
+| Component library (design) | Figma `UI kit funnel`, key `qZpbkYHxqKXrXhAxiXDBkz` — pages `00 · Start here` `0:1`, `01 · Foundations` `3:2`, `02 · Components` `3:3` (seven shelves), `03 · Screens` `3:4`, `Playground` `3:5` | variables (Primitives 53, Semantic 47, Size 32), 15 text styles, 63 components and 37 icons, example screens; page by page: `knowledge/figma-map.md`; node ids: `knowledge/figma-registry.md`; each component's node: `knowledge/component-map.md` |
+| Product design files | Figma mirror of production `Funnel from Production`, key `acBPwzARlQjfBAWNSjEoM7` — 26 pages: topic pages `01`–`16` (funnel, My Account, markets, system), two review pages `R1`, `R2`, service pages | every production screen 1:1, read only; which page and section: `knowledge/figma-registry.md` (103 sections, 20 of them scenarios); each screen and state with its link: `knowledge/screens.md`; by flow: `knowledge/flows.md` |
 | Design tokens | `packages/ui/tokens/tokens.json` → `packages/ui/src/tokens.css` | copy in `knowledge/tokens.json` |
 | Component code | `packages/ui` (`@doktorabc/ui`, React) | rules for writing one: `packages/ui/CONTRIBUTING.md` |
-| Component docs / Storybook | https://doktorabc-web-ds.vercel.app (locally `npm run storybook`, port 6006) | source `apps/storybook`; groups Foundations, Components, Screens; the list with props: `knowledge/components.md` |
+| Component docs / Storybook | https://doktorabc-web-ds.vercel.app (locally `npm run storybook`, port 6006) | source `apps/storybook`; 87 entries, 443 stories: Start here, Product, Rules, Foundations, Components (Actions, Forms, Feedback, Layout, Commerce, Account), Screens (Funnel, Account); entry ↔ story file ↔ component ↔ kit node: `knowledge/storybook-map.md`; the list with props: `knowledge/components.md` |
 | Icon set | `Icon` component (kit and Storybook); production icons on the mirror page `Assets · icons` | |
 | Rules | `docs/design-handbook/05-design-rules.md` | copy in `knowledge/design-rules.md` |
 

@@ -1,6 +1,6 @@
 {
   "repository": "gorelikroman/doktorabc-web-ds",
-  "commit": "290feefb",
+  "commit": "494c8c6a",
   "synced": "2026-12-08",
   "watch": [
     "docs/design-handbook",
@@ -18,7 +18,9 @@
     "packages/ui/tokens/tokens.json": "knowledge/tokens.json",
     "docs/design-handbook/09a-system-decisions.md": "knowledge/system-decisions.md",
     "docs/design-handbook/01-figma-map.md": "knowledge/figma-map.md",
+    "docs/design-handbook/01b-figma-registry.md": "knowledge/figma-registry.md",
     "COMPONENT-MAP.md": "knowledge/component-map.md",
-    "docs/design-handbook/12-pm-prompt-guide.md": "knowledge/prompt-guide.md"
+    "docs/design-handbook/12-pm-prompt-guide.md": "knowledge/prompt-guide.md",
+    "docs/design-handbook/21-storybook-map.md": "knowledge/storybook-map.md"
   }
 }
