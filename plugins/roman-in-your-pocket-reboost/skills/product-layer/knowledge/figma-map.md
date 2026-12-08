@@ -4,7 +4,7 @@
 
 > Read from the live files through the Figma MCP on **2026-12-08** (read-only; account Roman
 > Gorelik, organization Sky Marketing Ltd, Full seat). It replaces the capture of 2026-09-07;
-> what changed since then is listed in §14. Counts are those of 2026-12-08: a node id stays
+> what changed since then is listed in §15. Counts are those of 2026-12-08: a node id stays
 > valid when a count moves, so trust the id and re-count when the number matters.
 >
 > Every screen of the funnel with its node id: [01a-funnel-screens.md](funnel-screens.md).
@@ -12,8 +12,8 @@
 > [01b-screens-registry.md](screens-registry.md), generated from Figma.
 > Storybook, code and Code Connect: [21-storybook-map.md](storybook-map.md).
 >
-> Fourteen files are known: the eight this handbook already named and six the owner pointed to
-> on 2026-12-08. The Figma project folders cannot be listed by the tools used here, so a file
+> Nineteen files are known: the eight this handbook already named and eleven the owner pointed
+> to on 2026-12-08. The Figma project folders cannot be listed by the tools used here, so a file
 > that nobody named is not in this map.
 
 ## 1. Files
@@ -27,13 +27,17 @@
 | **🇺🇸 Home & category pages** | `VE2efeNtNTV6ajWSxXIo27` | The public site: homepage, menu, sign-in sheet, Self-care quick match, product cards, legal and static pages; category-page research and design | page `✅ READY TO DEV` (`0:1`) — §6 |
 | **Email - Funnel** | `uRNCDrNIB5i9NO9SQsewmD` | Every system email as a desktop and a mobile frame, and the email components | page `All System Reboost Mails` (`0:1`) — §7 |
 | **PDF** | `7H3DZsbjty2yTuemTCczUs` | Documents sent as PDF: receipts and the lab results report (A4) | pages `Invoice` (`0:1`), `Lab Resultes` (`71:45`) — §7 |
-| Reboost - Marketing Assets | `hyTeYbin2F2RrKRq6MMjMj` | The brand board: logo, colours, typography, icons for profiles, social banners, backgrounds, photography, product imagery, line art | page `Marketing assets 2` (`77:387`) — §8 |
-| Reboost - Social Content (IG + FB) | `MCJdiGpI2fGgcLGG08Kowd` | Social posts and stories, the profile grid, LinkedIn covers | marketing, not product — §8 |
-| 🇺🇸 USA competitors mapping (FigJam) | `ZO1j9ketDq1VAcZn55bBdf` | Competitor flows mapped on a board: `hims`, `ro.co`, general notes | research, not a source — §8 |
-| 🔔 My Subscription | `v39wDgVX92yl64SGbrpQEa` | The subscription section by another designer; the owner's review pairs. Older than My Account ALL | nothing to hand off — §9 |
-| Settings / My Account | `kdVxqJLPU5UaZoiAKIudlF` | The settings section by another designer. Older than My Account ALL | nothing to hand off — §9 |
-| Review collection | `vdFkmYUE5h0ndTS9pfc2k8` | Screens collected for the design review of September 2026; the node ids in `09-decisions.md` point here unless another file is named | not a source — §10 |
-| My Orders (example) | `dufeMtajHqPPzwcq4GgTv2` | A training run of `prd-to-figma` and a density scale | not a source — §10 |
+| Reboost - Marketing Assets | `hyTeYbin2F2RrKRq6MMjMj` | The brand board: logo, colours, typography, icons for profiles, social banners, backgrounds, photography, product imagery, line art | page `Marketing assets 2` (`77:387`) — §9 |
+| Reboost - Social Content (IG + FB) | `MCJdiGpI2fGgcLGG08Kowd` | Social posts and stories, the profile grid, LinkedIn covers | marketing, not product — §9 |
+| **Reboost Back Office (BO)** | `5Y8sBaelgd1h6LZyNHl7pt` | The internal back office: launching a category, a product and a plan, questionnaires, choose treatment, orders, customers, coupons, pharmacies, website, team. Its own components, `BO/*` | page `Reboost BO` (`0:1`) — §8 |
+| **Reboost Marketing LP** | `fXtASbLKCsBMpVNIOJCMqj` | Five weight-loss landing pages for paid traffic and their components | page `LP Ready For Dev` (`0:1`) — §6 |
+| **Markting Mails** | `9N4zmBscVaBrpvmw4EpVRL` | Marketing email flows by lifecycle stage, and the **Email Design System** | pages `Marketing Mails` (`0:1`), `Email Design System` (`200:11228`) — §7 |
+| 🇺🇸 USA competitors mapping (FigJam), two boards | `5pNr3pSxfQKSEOMZWTN0fu` (six pages, changed 2026-11-23) · `ZO1j9ketDq1VAcZn55bBdf` (one page, changed 2026-11-09) | Competitor research: full funnels, product images, home and category pages, ads, emails, landing pages | research, not a source — §9 |
+| Untitled | `pbbByMlbDGohPeLGjQiTjD` | "Competitor ads · Meta Ad Library · 18 Nov 2026": an overview and one board per competitor | research, not a source — §9 |
+| 🔔 My Subscription | `v39wDgVX92yl64SGbrpQEa` | The subscription section by another designer; the owner's review pairs. Older than My Account ALL | nothing to hand off — §10 |
+| Settings / My Account | `kdVxqJLPU5UaZoiAKIudlF` | The settings section by another designer. Older than My Account ALL | nothing to hand off — §10 |
+| Review collection | `vdFkmYUE5h0ndTS9pfc2k8` | Screens collected for the design review of September 2026; the node ids in `09-decisions.md` point here unless another file is named | not a source — §11 |
+| My Orders (example) | `dufeMtajHqPPzwcq4GgTv2` | A training run of `prd-to-figma` and a density scale | not a source — §11 |
 
 **The page ladder.** The product files (funnel, questionnaires, home and category pages) share
 one set of pages, and a screen climbs it:
@@ -76,7 +80,7 @@ demos that are **not a source**.
 | `candidates` (frame) | `4179:2410` | — | two icon candidates, not in the library |
 
 The catalogue with properties and "when to use": [04-components.md](components.md) (written
-for 224 components; the 34 added since are in §14).
+for 224 components; the 34 added since are in §15).
 
 ### Variables and styles
 
@@ -293,6 +297,24 @@ Mobile 390 and desktop 1440 (not 375 and 920 as in the funnel).
 | 12 · About us · Mobile + Desktop + scroll story (Dean 12 Nov) | `5361:7894` | 8 | the About page |
 | 13 · Error states · 404 + errors (homepage + static pages, CMS) | `5843:9032` | 4 | 404 and error states |
 
+### Marketing landing pages (`fXtA…`)
+
+File **Reboost Marketing LP**, page `LP Ready For Dev` (`0:1`). Start with `00 · Overview · read
+me first` `151:2`. Each landing page is a section named with its route; frames are mobile 390,
+desktop 1440 and notes.
+
+| Section | Node |
+|---|---|
+| 01 · LP 1 · Wegovy® · Hers journey · /wl/wegovy | `150:1917` |
+| 02 · LP 2 · GLP-1 range · Hers Facebook journey · /wl/glp1 | `150:1921` |
+| 03 · LP 3 · GLP-1 from $99 · Medvi journey · /wl/99 | `150:1925` |
+| 04 · LP 4 · See if you qualify · Noom Med journey · /wl/qualify | `150:1929` |
+| 05 · LP 5 · GLP-1 catalog, compounded · Mochi short-form journey · /wl/compounded | `150:1933` |
+| 06 · Components (LP v2/*) | `151:29` |
+| 07 · Image library · do not ship | `151:30` |
+
+The page `For review` (`58:2`) is empty.
+
 ## 7. Emails and PDF documents
 
 **Email - Funnel** (`uRNC…`), page `All System Reboost Mails` (`0:1`):
@@ -306,6 +328,22 @@ Mobile 390 and desktop 1440 (not 375 and 920 as in the funnel).
 
 The page `Archive` (`31:53`) holds 41 earlier email examples.
 
+**Markting Mails** (`9N4z…`), the marketing emails.
+
+- Page `Email Design System` (`200:11228`) is the rulebook for any new email; read `00 · How to
+  build an email (read first)` `200:11316` first. Then `01 · Foundations` `200:11317`, `02 ·
+  Components` `200:11318` (62 sets and 12 components), `03 · Images` `200:11319`, `04 ·
+  Templates` `200:11320` (Lead, Abandon, Care, Plan, Win-back, Newsletter, each desktop and
+  mobile, and SMS), `05 · Legacy and reference` `200:11321` (mirrors of the system-email
+  components; not for new emails).
+- Page `Marketing Mails` (`0:1`): 31 sections, one per flow, named `FL-<stage>-<nn> · <name>`,
+  each email as 1015 (annotated), 600 and 375 frames. The stages, with their index frames:
+  Leads `FL-LEAD` (`52:1784`) · Abandon `FL-ABN` (`52:1787`) · First 90 days `FL-ONB` and side
+  effects by category `FL-SFX-WL / ED / HL / TRT / MEN / SC / PEP` (`52:2275`) · Plans `FL-PLN`
+  and `FL-SAV` (`52:2767`) · Help `FL-HLP` (`52:2852`) · Win-back `FL-WIN` (`52:2879`) · Growth
+  `FL-GRW` (`52:3017`); `DSC · Discreet versions` `237:10486`; the whole map: `Flow map · index`
+  `62:2141`.
+
 **PDF** (`7H3D…`). Each document is an A4 frame (794 wide) with a `Scenario / <id>` note
 (480 wide) beside it that says when the document is sent.
 
@@ -317,7 +355,33 @@ The page `Archive` (`31:53`) holds 41 earlier email examples.
 
 The email components live in the email file, not in the UI Kit.
 
-## 8. Brand, marketing and research files
+## 8. The Back Office file (`5Y8s…`)
+
+File **Reboost Back Office (BO)**, one page `Reboost BO` (`0:1`), 15 sections. An internal tool
+for the team, desktop 1440, with **its own component set** `BO/*` (54 components in the section
+`Components` `50:259`: Button, Badge, Tag, Toggle, Input, Sidebar, Page header, Table, Modal,
+Drawer, Wizard step, Timeline event, Filter bar, Empty state, Phone preview …). The handbook's
+archetypes and rules describe the patient product; no chapter covers this tool yet.
+
+| Section | Node |
+|---|---|
+| 0 · Read me | `52:468` |
+| 1 · Launch center | `52:618` |
+| 2 · Launch a category | `55:44555` |
+| 3 · Launch a product | `56:13905` |
+| 4 · Launch a plan | `58:17443` |
+| 5 · Choose Treatment | `55:7735` |
+| 6 · Questionnaires | `55:41544` |
+| 7 · Orders (support) | `53:876` |
+| 8 · Customers & subscriptions | `54:4276` |
+| 9 · Coupons | `54:37804` |
+| 10 · Pharmacies & stock | `54:38770` |
+| 11 · Website | `54:39371` |
+| 12 · Team & integrations | `54:40271` |
+| 13 · Notes for dev | `90:36197` |
+| Components | `50:259` |
+
+## 9. Brand, marketing and research files
 
 Not product screens. Use them for a logo, a photo, a brand colour reference or a competitor
 example; never as a source of UI components or tokens.
@@ -332,11 +396,19 @@ example; never as a source of UI components or tokens.
   (`02 · P1 Who we are` … `05 · P4 What we help with`, the `v2` and `v3` sets), the profile
   grid, `LinkedIn` `362:3711`, and `v3 · 00 · Free photo library (Unsplash License)` `46:148`;
   page `Instagram Launch Lika` (`57:188`) — launch posts and stories. Frames are 1080 wide.
-- **🇺🇸 USA competitors mapping** (`ZO1j…`, a FigJam board): one page, nine sections — `hims`
-  `561:1943` (57 frames), `ro.co` `627:2074`, `general` `380:1905`, and six
-  unnamed flow maps.
+- **🇺🇸 USA competitors mapping**, two FigJam boards with the same name. `5pNr…` has six pages:
+  `Full Funnel Competitors` (`0:1`: `hims` `561:1943`, `ro.co` `627:2074`, categories of nine
+  more brands, `Menopause · Evernow`), `Competitors Product Images` (`1219:2031`, by category),
+  `Competitors Home & Category Pages` (`1191:2025`, twelve brands and the e-commerce
+  benchmarks), `Competitors Ads` (`1201:10042`, 24 competitors and an overview), `Competitors
+  Emails` (`1364:2038`), `Competitors LP` (`1373:2`, 26 landing pages and `LP overview ·
+  patterns + Reboost LP blueprint` `1384:2042`). `ZO1j…` has one page with the `hims` and
+  `ro.co` sections and the same six unnamed flow maps; it was changed last on 2026-11-09, two
+  weeks before the other.
+- **Untitled** (`pbbB…`): one page, "Competitor ads · Meta Ad Library · 18 Nov 2026" — `00 ·
+  Overview · what competitors advertise and how they sell` `3:2` and one board per competitor.
 
-## 9. The two older My Account files
+## 10. The two older My Account files
 
 Kept for history; the screens that shipped are in My Account ALL.
 
@@ -351,14 +423,14 @@ Kept for history; the screens that shipped are in My Account ALL.
   Information `4070:7715` and Delivery Addresses `4070:7969`; `✏️ In proccess` and `Draft`
   repeat the areas as working copies.
 
-## 10. Files that are not a source
+## 11. Files that are not a source
 
 - **Review collection** (`vdFk…`): one page, 69 loose frames and three sections (`ED ·
   Follow-up` `1:14843`, `Section 1` `1:16520`, `Section 4` `1:18215`). Node ids such as `1:877`
   in `09-decisions.md` and `08-design-review/` point here.
 - **My Orders (example)** (`dufe…`): one page, 31 frames.
 
-## 11. Naming
+## 12. Naming
 
 **Screen frame:** `{StepCode} / {platform} / {variant}` — `OC / mobile / FTB-A / monthly`,
 `Checkout · 1 Delivery / desktop / medication`, `Disq / mobile / FTB-B / contact`.
@@ -388,7 +460,7 @@ screens **cannot be trusted**.
 — `checkout.shipping.default`, `oc.summary.ftb-a.monthly`. Registry:
 `docs/figma-handoff/screen-registry.md`.
 
-## 12. Where to put new mockups
+## 13. Where to put new mockups
 
 - The PM creates **their own page** in the file the work belongs to (funnel → `42dz…`,
   questionnaire → `OscW…`, account → `cG25…`) and sends a link with the page's `node-id`. The
@@ -403,7 +475,7 @@ screens **cannot be trusted**.
 - Start from the nearest reference screen: the same step in the Weight Loss lane, or the same
   step in the lane of the category.
 
-## 13. What is not in Figma (do not look for it)
+## 14. What is not in Figma (do not look for it)
 
 - A separate "design rules" file — the rules live in the repository (`05-design-rules.md`).
 - Published Code Connect for Figma-only components (`CrosssellCard`, `SectionTimeline`,
@@ -412,7 +484,7 @@ screens **cannot be trusted**.
   `apps/ds-mcp/`, not deployed.
 - A deployed Storybook address — see [21-storybook-map.md](storybook-map.md).
 
-## 14. What changed between 2026-09-07 and 2026-12-08
+## 15. What changed between 2026-09-07 and 2026-12-08
 
 The other chapters were written against the September state. Until they are refreshed, this
 is where they are behind:
@@ -442,6 +514,8 @@ is where they are behind:
   Center page. Chapters 17–19 still cite `fo Review PM` (`1:4`).
 - **New surfaces with no chapter yet:** Doctor chat, Medication Guides, the Help Center, Med
   Alerts, Report a Bug, lab results, the logged-out account screens.
-- **Six files this handbook did not name before** (§6–§8): home and category pages, emails,
-  PDF documents, marketing assets, social content, the competitors board. The home and category
+- **Eleven files this handbook did not name before** (§6–§9): home and category pages, the
+  marketing landing pages, system emails, marketing emails with the Email Design System, PDF
+  documents, the Back Office, marketing assets, social content, two competitor boards and the
+  competitor-ads file. The home and category
   pages use 390 and 1440 frames; chapters 05, 15 and 17 describe 375, 920 and 1240 only.
