@@ -1,4 +1,4 @@
-<!-- COPY of docs/design-handbook/13-typography-roles-and-patterns.md in gorelikroman/beluga-ds. Edit the source, then run Roman in your Pocket scripts/sync_pack.py. -->
+<!-- COPY of docs/design-handbook/13-typography-roles-and-patterns.md in gorelikroman/reboost-ds. Edit the source, then run Roman in your Pocket scripts/sync_pack.py. -->
 
 # Typography roles and patterns — the decided system
 
@@ -10,9 +10,9 @@
 > **This file wins over `03-typography.md` and `prd-to-figma/references/typography-usage.md`
 > for any new or edited screen.** 03 still describes the 45 styles that exist in the UI Kit
 > library today; this file describes which role each text plays and which style it gets.
-> Machine-readable version: `13-typography-rules.json` (`13-typography-rules.json` in the beluga-ds repository)
+> Machine-readable version: `13-typography-rules.json` (`13-typography-rules.json` in the reboost-ds repository)
 > (21 styles + 190 canonical "text → style" entries). Old style → new style map for the
-> migration: `11-typography-migration.md` (`11-typography-migration.md` in the beluga-ds repository).
+> migration: `11-typography-migration.md` (`11-typography-migration.md` in the reboost-ds repository).
 
 ## 0. Style names today and after the kit release
 

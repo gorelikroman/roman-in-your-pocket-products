@@ -12,7 +12,7 @@ One brain, pluggable products.
 | `gorelikroman/roman-in-your-pocket` | public | **The critic (the brain).** Product-neutral: no product or company is named anywhere, history included. Plugin `roman-in-your-pocket@roman-in-your-pocket`. English only (`scripts/check_skill.py` enforces it). Defines the pack standard and ships the tools that keep packs in order: `scripts/new_pack.py`, `check_pack.py`, `sync_pack.py`. |
 | `gorelikroman/roman-in-your-pocket-products` | must be private (this one) | **Every product pack**, one marketplace: `plugins/roman-in-your-pocket-reboost`, `-drabc-app`, `-drabc-web`. Also the Testplane pilot, presentations, this note. |
 | `gorelikroman/roman-in-your-pocket-pack-template` | public | A blank pack repository for other teams ("Use this template"). |
-| `gorelikroman/beluga-ds` | private | Reboost design system; source of the Reboost pack. Read-only for agents. |
+| `gorelikroman/reboost-ds` | private | Reboost design system; source of the Reboost pack. Renamed from `beluga-ds` on 2026-12-08; its Storybook is still served at `beluga-ds-storybook.vercel.app` (the Vercel project keeps the old name). Read-only for agents unless the owner asks. |
 | `gorelikroman/drabc-app-ds` | private | Dr.ABC Application design system (React Native kit, Storybook); source of the app pack's `knowledge/`. |
 | `gorelikroman/doktorabc-web-ds` | private | DoktorABC Web design system and product knowledge base; source of the web pack. Until 2026-12-08 the web pack lived there as its own marketplace; it moved here. |
 | `gorelikroman/design-critic` | legacy | The repository the core was split from. Its history holds the Reboost layer. Superseded; keep it read-only. |
@@ -42,7 +42,7 @@ One brain, pluggable products.
 
 ## Open work
 
-1. **beluga-ds still calls the critic `design-critic`** (the owner's change; read-only for agents):
+1. **reboost-ds still calls the critic `design-critic`** (the owner's change; read-only for agents):
    `AGENTS.md`, `docs/design-handbook/20-design-critic-binding.md` and `README.md`, the skills
    `prd-to-figma`, `reboost-mockup`, `reboost-review`, and `reboost-setup`, which checks
    `~/.claude/skills/design-critic/` and sends people to the legacy repository. The Reboost pack
@@ -57,7 +57,7 @@ One brain, pluggable products.
    on the open page, highlight findings, compare with the Figma frame, file a bug from
    `templates/bug-report.md`. The checks already ran on all 349 Reboost stories
    (`visual-testing/`).
-5. **Testplane in beluga-ds CI**: move `visual-testing/` config and references into beluga-ds
+5. **Testplane in reboost-ds CI**: move `visual-testing/` config and references into reboost-ds
    so both passes run on its pull requests (owner's change; read-only for agents).
 6. **Demo page cuts**, proposed and not answered (`presentation/demo/critic-in-action.html`):
    drop “A button that doesn’t respond” and “A toast that eases in”; fix the ⌘K card with real

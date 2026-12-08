@@ -1,4 +1,4 @@
-<!-- COPY of docs/design-handbook/21-storybook-map.md in gorelikroman/beluga-ds. Edit the source, then run Roman in your Pocket scripts/sync_pack.py. -->
+<!-- COPY of docs/design-handbook/21-storybook-map.md in gorelikroman/reboost-ds. Edit the source, then run Roman in your Pocket scripts/sync_pack.py. -->
 
 # Storybook map — what is shown where, and what it is in code and in Figma
 

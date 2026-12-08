@@ -1,6 +1,6 @@
-<!-- Snapshot of gorelikroman/beluga-ds docs/design-handbook/09-decisions.md at commit 319a9a6e, taken 2026-12-08 by Roman in your Pocket
+<!-- Snapshot of gorelikroman/reboost-ds docs/design-handbook/09-decisions.md at commit 319a9a6e, taken 2026-12-08 by Roman in your Pocket
      scripts/sync_pack.py. The canonical log lives in the source repository: edit it there and
-     refresh this copy. Relative links below (08-design-review/, 10-fix-backlog.md, 17-…, 18-…) point into beluga-ds docs/design-handbook/. Node ids (1:877 …) are in the review collection file vdFkmYUE5h0ndTS9pfc2k8 unless another file is named. -->
+     refresh this copy. Relative links below (08-design-review/, 10-fix-backlog.md, 17-…, 18-…) point into reboost-ds docs/design-handbook/. Node ids (1:877 …) are in the review collection file vdFkmYUE5h0ndTS9pfc2k8 unless another file is named. -->
 
 # Reboost Design Decisions Log — by Archetype
 

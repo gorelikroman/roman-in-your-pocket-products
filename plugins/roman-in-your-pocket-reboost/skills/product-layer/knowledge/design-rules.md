@@ -1,4 +1,4 @@
-<!-- COPY of docs/design-handbook/05-design-rules.md in gorelikroman/beluga-ds. Edit the source, then run Roman in your Pocket scripts/sync_pack.py. -->
+<!-- COPY of docs/design-handbook/05-design-rules.md in gorelikroman/reboost-ds. Edit the source, then run Roman in your Pocket scripts/sync_pack.py. -->
 
 # Reboost design rules — doctrine, style, hard rules
 
@@ -370,7 +370,7 @@ here" (a different shape/texture/color world).
 
 ## 9. Critic checklist (run against a screenshot; count, don't eyeball)
 
-Run by the `design-critic` skill as bound in `20-design-critic-binding.md` (`20-design-critic-binding.md` in the beluga-ds repository);
+Run by the `design-critic` skill as bound in `20-design-critic-binding.md` (`20-design-critic-binding.md` in the reboost-ds repository);
 the list below is its project layer and the fallback when the skill is not installed.
 
 1. Squint test: exactly one dominant?

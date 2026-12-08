@@ -1,4 +1,4 @@
-<!-- COPY of docs/design-handbook/16-spacing.md in gorelikroman/beluga-ds. Edit the source, then run Roman in your Pocket scripts/sync_pack.py. -->
+<!-- COPY of docs/design-handbook/16-spacing.md in gorelikroman/reboost-ds. Edit the source, then run Roman in your Pocket scripts/sync_pack.py. -->
 
 # Система отступов — зазоры автолейаутов
 
@@ -11,7 +11,7 @@
 > стили и кегли — [`13-typography-roles-and-patterns.md`](typography.md);
 > из каких блоков собирается экран — [`15-pattern-library.md`](patterns.md).
 > Паддинги карточек и страницы здесь не описаны — они в 05 §3.
-> Журнал аудита, решения и логи правок — `../spacing-audit-2026-09/` (`../spacing-audit-2026-09/README.md` in the beluga-ds repository).
+> Журнал аудита, решения и логи правок — `../spacing-audit-2026-09/` (`../spacing-audit-2026-09/README.md` in the reboost-ds repository).
 
 Файлы в подписях: **kit** — UI Kit `BvhK4O1XjvVipAAS7yZ1h3`, **fn** — воронка
 `42dzqhSYu8TNmywyhJJfOR`. M — Mobile, D — Desktop.
@@ -61,26 +61,26 @@
 
 ### Примеры
 
-!attached: поле → подсказка, 4 (`16-spacing-shots/01-attached-field-helper-4.png` in the beluga-ds repository)
+!attached: поле → подсказка, 4 (`16-spacing-shots/01-attached-field-helper-4.png` in the reboost-ds repository)
 *attached — kit `3428:1363` (`Commerce/CouponRow`, State=Applied): поле с кнопкой → `HelperText`, **4** (`gap/2xs`).*
 
-!inline: значок + текст, 8 (`16-spacing-shots/02-inline-icon-text-8.png` in the beluga-ds repository)
+!inline: значок + текст, 8 (`16-spacing-shots/02-inline-icon-text-8.png` in the reboost-ds repository)
 *inline — fn `3360:89842`: значок `checkmark-badge` + текст в строке, **8** (`gap/sm`).*
 
-!group: строки преимуществ, 12 (`16-spacing-shots/03-group-feature-rows-12.png` in the beluga-ds repository)
+!group: строки преимуществ, 12 (`16-spacing-shots/03-group-feature-rows-12.png` in the reboost-ds repository)
 *group — fn `3355:51498`: стопка `Commerce/IconFeatureRow`, **12** (`gap/md`).*
 
-!heading: подзаголовок → варианты оплаты, 16 (`16-spacing-shots/04-heading-subheading-options-16.png` in the beluga-ds repository)
+!heading: подзаголовок → варианты оплаты, 16 (`16-spacing-shots/04-heading-subheading-options-16.png` in the reboost-ds repository)
 *heading — fn `2878:30133` (M): `Heading/Subheading S` «Choose a payment method» → список способов, **16** (`gap/lg`).*
 
-!block: стопка полей формы, M 24 (`16-spacing-shots/05-block-form-fields-m24.png` in the beluga-ds repository)
+!block: стопка полей формы, M 24 (`16-spacing-shots/05-block-form-fields-m24.png` in the reboost-ds repository)
 *block — fn `2700:13609` (M): стопка полей адреса, **24**; тот же блок на десктопе fn `2704:16311` — **32**. Одна переменная `gap/2xl`, разные режимы.*
 
-!section: две смысловые секции в карточке, 32 (`16-spacing-shots/06-section-two-sections-in-card-32.png` in the beluga-ds repository)
+!section: две смысловые секции в карточке, 32 (`16-spacing-shots/06-section-two-sections-in-card-32.png` in the reboost-ds repository)
 *section — fn `4224:45365` (M): «кнопка + подпись» и ещё раз «кнопка + подпись», **32** (`gap/3xl`).
 Роман: «это две смысловые секции — кнопка и подпись, их нужно надёжно разлепить».*
 
-!page: шапка → контент, D 56 (`16-spacing-shots/07-page-header-content-d56.png` in the beluga-ds repository)
+!page: шапка → контент, D 56 (`16-spacing-shots/07-page-header-content-d56.png` in the reboost-ds repository)
 *page — fn `3355:44697` (D): `Navigation/Header` → контент экрана, **56** (`gap/5xl`, режим Desktop).*
 
 ## 3. Текст над текстом — оптическое правило
@@ -127,7 +127,7 @@ Value label 13/16 — 1,5 · Label 14/20 — 3 · Amount 16/24 — 4 · Display/
 - **Подзаголовок 16–18 → `Body/Caption` = 4** для всей семьи (оптика давала 8 для Subheading S;
   Роман шесть раз подряд выбрал 4).
 
-!оптика: Heading 22 → Lead, 12 (`16-spacing-shots/08-optical-heading22-lead-12.png` in the beluga-ds repository)
+!оптика: Heading 22 → Lead, 12 (`16-spacing-shots/08-optical-heading22-lead-12.png` in the reboost-ds repository)
 *Текст над текстом — fn `2704:15996` (D): `Heading/Heading` «How your dosing plan works» → `Heading/Lead`, **12** (`gap/md`).*
 
 Оптические зазоры (2–16) одинаковы на M и D — токены `gap/3xs`…`gap/lg` от режима не зависят.
@@ -150,10 +150,10 @@ Value label 13/16 — 1,5 · Label 14/20 — 3 · Amount 16/24 — 4 · Display/
 | Блок FAQ и блок «Need help?» внизу страницы | вертикальные паддинги обёртки 16 (`padding/lg`); две кнопки друг под другом — 12 (`gap/md`) | решение Романа 29.09 («Vertical paddings … for all FAQ and NEED HELP»): паддинг 16 сверху и снизу на всех страницах, мобилка и десктоп |
 | Отрицательный зазор (наложение) | — | решает автор |
 
-!stat: подпись + крупная цифра, 24 (`16-spacing-shots/10-stat-label-number-24.png` in the beluga-ds repository)
+!stat: подпись + крупная цифра, 24 (`16-spacing-shots/10-stat-label-number-24.png` in the reboost-ds repository)
 *Исключение stat — fn `3355:44705` (D): «Success Probability» + `Display/Stat Large` «94%» в ряд, **24**.*
 
-!крупный заголовок → контент, 32 (`16-spacing-shots/09-heading-large-title-content-32.png` in the beluga-ds repository)
+!крупный заголовок → контент, 32 (`16-spacing-shots/09-heading-large-title-content-32.png` in the reboost-ds repository)
 *Сдвиг heading → section — fn `3360:54005` (M): `Heading/Heading` «Explore other treatment options» → табы и карточки, **32** (`gap/3xl`; на D 40).*
 
 ## 5. Инварианты

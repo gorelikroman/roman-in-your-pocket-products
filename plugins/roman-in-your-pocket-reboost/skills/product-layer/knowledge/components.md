@@ -1,4 +1,4 @@
-<!-- COPY of docs/design-handbook/04-components.md in gorelikroman/beluga-ds. Edit the source, then run Roman in your Pocket scripts/sync_pack.py. -->
+<!-- COPY of docs/design-handbook/04-components.md in gorelikroman/reboost-ds. Edit the source, then run Roman in your Pocket scripts/sync_pack.py. -->
 
 # Reboost UI Kit component catalog
 

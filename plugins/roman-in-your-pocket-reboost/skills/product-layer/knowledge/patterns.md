@@ -1,4 +1,4 @@
-<!-- COPY of docs/design-handbook/15-pattern-library.md in gorelikroman/beluga-ds. Edit the source, then run Roman in your Pocket scripts/sync_pack.py. -->
+<!-- COPY of docs/design-handbook/15-pattern-library.md in gorelikroman/reboost-ds. Edit the source, then run Roman in your Pocket scripts/sync_pack.py. -->
 
 # Pattern library — how a Reboost screen is assembled
 
@@ -7,7 +7,7 @@
 > role each slot takes, and which kit component renders it. Patterns are composed; they are not
 > redesigned per screen.
 >
-> Machine-readable mirror: `15-patterns.json` (`15-patterns.json` in the beluga-ds repository). Type roles and styles:
+> Machine-readable mirror: `15-patterns.json` (`15-patterns.json` in the reboost-ds repository). Type roles and styles:
 > [`13-typography-roles-and-patterns.md`](typography.md). Spacing, colour
 > and layout laws: [`05-design-rules.md`](design-rules.md). Component catalogue:
 > [`04-components.md`](components.md).

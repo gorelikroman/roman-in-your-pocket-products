@@ -6,7 +6,7 @@ one plugin per product, all in one marketplace, all in one shape.
 
 | Pack | Product | Follows |
 |---|---|---|
-| `roman-in-your-pocket-reboost` | Reboost: US telehealth funnel, questionnaires, My Account (responsive web) | `gorelikroman/beluga-ds` — `docs/design-handbook/` |
+| `roman-in-your-pocket-reboost` | Reboost: US telehealth funnel, questionnaires, My Account (responsive web) | `gorelikroman/reboost-ds` — `docs/design-handbook/` |
 | `roman-in-your-pocket-drabc-app` | Dr.ABC Application: the DoktorABC mobile app (React Native) | the pack is the handbook; code kit and component map from `gorelikroman/drabc-app-ds` |
 | `roman-in-your-pocket-drabc-web` | DoktorABC Web: the order funnel and My Account of the website | `gorelikroman/doktorabc-web-ds` — `docs/design-handbook/`, `docs/product/`, tokens |
 
@@ -81,7 +81,7 @@ the commit. With the repositories checked out side by side:
 
 ```bash
 # what is behind (exit 1 when a pack is)
-python3 ../roman-in-your-pocket/scripts/sync_pack.py plugins/roman-in-your-pocket-reboost   --source ../beluga-ds        --check
+python3 ../roman-in-your-pocket/scripts/sync_pack.py plugins/roman-in-your-pocket-reboost   --source ../reboost-ds        --check
 python3 ../roman-in-your-pocket/scripts/sync_pack.py plugins/roman-in-your-pocket-drabc-app --source ../drabc-app-ds     --check
 python3 ../roman-in-your-pocket/scripts/sync_pack.py plugins/roman-in-your-pocket-drabc-web --source ../doktorabc-web-ds --check
 ```
