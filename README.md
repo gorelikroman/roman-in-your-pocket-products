@@ -62,8 +62,9 @@ Where to look, in any pack:
 
 | Question | Place |
 |---|---|
-| Where is what in Figma: the library, the product's files, pages, the handoff section | `product.md` §2 · `knowledge/figma-map.md` (reboost, drabc-web) |
-| Where is Storybook and how is it run | `product.md` §2, row "Component docs / Storybook" |
+| Where is what in Figma: the library, the product's files, pages, the handoff section | `product.md` §2 · `knowledge/figma-map.md` (every pack) |
+| A particular screen and its node id | reboost: `knowledge/funnel-screens.md`, `screens-registry.md` · drabc-app: `knowledge/figma-map.md` · drabc-web: `knowledge/screens.md` |
+| Where is Storybook and how is it run; which entry shows which component | `product.md` §2, row "Component docs / Storybook" · `knowledge/storybook-map.md` (reboost, drabc-app) · `knowledge/component-map.md` (drabc-web) |
 | Which component is which Figma node and which code | `knowledge/component-map.md` (drabc-app, drabc-web) · `knowledge/components.md` |
 | Colours, type, spacing, radius, sizes, shadows — names and values | `product.md` §2 · `knowledge/tokens.*`, `typography.md`, `spacing.md` |
 | Which component in which situation | `product.md` §4 |

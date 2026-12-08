@@ -14,7 +14,7 @@
 This layer is a **portable summary**. The canonical source is the Reboost design handbook in
 the `gorelikroman/beluga-ds` repository (`docs/design-handbook/`, captured from the live Figma
 2026-09-07; typography decided 2026-09-15; spacing 2026-09-28; My Account 2026-09-27 … 10-05).
-This summary was taken from beluga-ds commit `849f214f` on 2026-11-27 (handbook last changed
+This summary was taken from beluga-ds commit `669378de` on 2026-11-27 (handbook last changed
 2026-10-05). `source.json` in this folder records the commit; Roman in your Pocket `scripts/sync_pack.py`
 compares it with beluga-ds and refreshes the layer.
 
@@ -22,7 +22,7 @@ compares it with beluga-ds and refreshes the layer.
   the handbook files named below and trust them over this summary. If they disagree, the
   handbook wins; point out the drift so this layer gets refreshed.
 - **When it is not** (the desktop app, claude.ai, another repository): work from this file and
-  `design-decisions.md`; say "Product: Reboost (summary layer, beluga-ds@849f214f)".
+  `design-decisions.md`; say "Product: Reboost (summary layer, beluga-ds@669378de)".
 - **Refreshing this layer:** Roman in your Pocket `scripts/sync_pack.py
   plugins/roman-in-your-pocket-reboost --source ../beluga-ds`, run in the products repository
   (its README has the full command), replaces `design-decisions.md` with the
@@ -31,8 +31,8 @@ compares it with beluga-ds and refreshes the layer.
   chapters.
 - **`knowledge/` holds full copies** of the chapters this summary is taken from: `figma-map.md`
   (01), `tokens.md` (02), `components.md` (04), `design-rules.md` (05), `typography.md` (13),
-  `patterns.md` (15), `spacing.md` (16). When a value or a node id is needed, read the copy, not
-  this summary.
+  `patterns.md` (15), `spacing.md` (16), and the maps `funnel-screens.md` (01a), `screens-registry.md`
+  (01b), `storybook-map.md` (21). When a value or a node id is needed, read the copy, not this summary.
 - **Inside beluga-ds, chapter 20 binds the critic** (`20-design-critic-binding.md`, 2026-10-05):
   the project log is `09-decisions.md` — never create a `design-decisions.md` there and never run
   the bootstrap of the review method; the yardstick order is `05` §8 → `05` §4b + `09` → `15` →
@@ -95,12 +95,12 @@ the same handbook. `refero-design` is for tasks with no Reboost pattern, never p
 
 | Source | Where | Notes |
 |---|---|---|
-| Component library (Figma) | "🇺🇸 UI KIT - reboost", file key `BvhK4O1XjvVipAAS7yZ1h3`, page `🧩 UI Kit` (`167:972`) | 224 components; the `Archive` page is not a source; "UX/UI Redesign" library variables are prohibited |
-| Product design files | funnel `42dzqhSYu8TNmywyhJJfOR` (page `✅ READY TO DEV`), questionnaires `OscW6YOfVFHkhDVHUYR2Ro`, My Subscription `v39wDgVX92yl64SGbrpQEa`, Settings / My Account `kdVxqJLPU5UaZoiAKIudlF`, **My Account ALL** `cG25dEPqZo1coNEABUAIAk` (page `fo Review PM` `1:4`: mobile + desktop pairs, the PM board, blockers), review collection `vdFkmYUE5h0ndTS9pfc2k8` | map: `docs/design-handbook/01-figma-map.md` |
+| Component library (Figma) | "🇺🇸 UI KIT - reboost", file key `BvhK4O1XjvVipAAS7yZ1h3`, page `🧩 UI Kit` (`167:972`) | 258 components on 2026-12-08 (224 in September); where each group sits on the canvas: `knowledge/figma-map.md` §2; the `Archive` page is not a source; "UX/UI Redesign" library variables are prohibited |
+| Product design files | handoff pages: funnel `42dzqhSYu8TNmywyhJJfOR` → `✅ READY TO DEV` (`0:1`, seven category lanes and twelve sections) · questionnaires `OscW6YOfVFHkhDVHUYR2Ro` → `✅ READY TO DEV` (`0:1`, 28 sections) · **My Account ALL** `cG25dEPqZo1coNEABUAIAk` → `Ready for DEV` (`0:1`, 20 sections) and `Help Center · Mobile · All content` (`2704:44095`) · home and category pages `VE2efeNtNTV6ajWSxXIo27` → `✅ READY TO DEV` (`0:1`, 15 sections; frames 390 and 1440) · emails `uRNCDrNIB5i9NO9SQsewmD` · PDF documents `7H3DZsbjty2yTuemTCczUs`. Older or not a source: My Subscription `v39wDgVX92yl64SGbrpQEa`, Settings / My Account `kdVxqJLPU5UaZoiAKIudlF`, review collection `vdFkmYUE5h0ndTS9pfc2k8`, brand and marketing files | the map of all fourteen files: `knowledge/figma-map.md`; every funnel screen: `knowledge/funnel-screens.md`; every frame of the other handoff pages: `knowledge/screens-registry.md`. Chapters `17`–`19` still cite the My Account review page `fo Review PM` (`1:4`) |
 | Design tokens | `packages/ui/src/styles/globals.css` (+ `typography.css`, `fonts.css`); Figma collections 01 Primitives, 02 Semantic, 03 Sizing, 04 Category | "source of truth = Figma Variables"; snapshot in `02-tokens.md` |
 | Component code | `@sml-hub/reboost-ui` (`packages/ui`), `@sml-hub/reboost-checkout` (`packages/checkout`), GitHub Packages | consuming: `CONSUMING.md`; code rules: `AGENTS.md` |
-| Component docs | Storybook `apps/storybook` (`pnpm storybook`, port 6006); no deployed URL | groups: Primitives, Molecules, Domain, Commerce, Foundations, Questionnaire, Pilot Screens, Handoff / Checkout |
-| Code Connect | `packages/ui/src/figma/*.figma.ts` | checkout package is out of scope |
+| Component docs / Storybook | Storybook `apps/storybook` (`pnpm storybook`, port 6006; `scripts/sb.sh` leaves it running); no deployed URL | 146 entries, 538 stories in 11 groups: Foundations, Primitives, Molecules, Domain, Commerce, Questionnaire, Navigation, Feedback, Patterns, Pilot Screens, Handoff. Entry ↔ story file ↔ component source ↔ kit node: `knowledge/storybook-map.md` |
+| Code Connect | `packages/ui/src/figma/*.figma.ts` — 241 connections | checkout package is out of scope; which entry is connected to which node: `knowledge/storybook-map.md` |
 | DS MCP server | `apps/ds-mcp` (`@sml-hub/ds-mcp`, not deployed): `get_component_inventory`, `get_tokens`, `get_policies`, `get_doctrine`, `search_knowledge`, `validate_design` | local: `DS_MCP_ALLOW_ANON=1 pnpm --filter @sml-hub/ds-mcp start` |
 | Icons | `@sml-hub/reboost-ui/icons` (116 icons); thin linear, stroke 1.5–2; 16 in rows, 24 standalone, 64–80 as popup illustration | |
 
@@ -313,13 +313,15 @@ Everything else that deviates is drift or an open question (§10), not an except
 
 ## 9. Working in the design file
 
-From `01-figma-map.md` §4–§5 (copy: `knowledge/figma-map.md`) and the repository's skills; inside
+From `01-figma-map.md` §11–§12 (copy: `knowledge/figma-map.md`) and the repository's skills; inside
 beluga-ds the skills `reboost-mockup` and `prd-to-figma` carry out these steps.
 
 1. Build on the PM's **own page** in the file the work belongs to (funnel `42dzqhSYu8TNmywyhJJfOR`,
-   questionnaires `OscW6YOfVFHkhDVHUYR2Ro`). Never build in `✅ READY TO DEV`: only the
+   questionnaires `OscW6YOfVFHkhDVHUYR2Ro`, account `cG25dEPqZo1coNEABUAIAk`, public site
+   `VE2efeNtNTV6ajWSxXIo27`). Never build in `✅ READY TO DEV`: only the
    design-system owner moves work there, after review. `Archive` is not a source.
-2. Start from the nearest reference screen in `✅ READY TO DEV` (`knowledge/figma-map.md` §2–§3).
+2. Start from the nearest reference screen in `✅ READY TO DEV`: find it in `knowledge/funnel-screens.md`
+   or `knowledge/screens-registry.md`.
 3. Every screen is two frames side by side: `… / mobile / …` (375) and `… / desktop / …` (920 for
    checkout, 1440 for pages with a sidebar or marketing content; 1240 in My Account).
 4. On the frame set the modes: `04 Category` = the category (or `Reboost`), `03 Sizing` = `Mobile`
@@ -347,6 +349,20 @@ rule or the universal one:
 - The questionnaire breakscreen is described as "the one legitimate case of two dominants",
   against lens 01 · Single dominant (whose only exception is a hero number and its phrase read
   as one sentence).
+
+**The handbook is behind the live Figma** (read 2026-12-08; the full list is `knowledge/figma-map.md` §14):
+
+- The UI Kit has 258 components; `components.md` (chapter 04) lists 224. `Commerce` grew from 28 to 45.
+- The funnel has seven category lanes; the handbook's chapters know four. Self-Care (Anti-Aging, Test Lab,
+  Metabolic Support), Menopause and Peptides have screens and no archetype rows yet.
+- Checkout is two steps since 1 Dec 2026 (`Checkout · 1 Delivery`, `Checkout · 2 Payment`); the one-screen
+  checkout the archetype in §5 describes is archived.
+- My Account has a `Ready for DEV` page with surfaces no chapter covers: Doctor chat, Medication Guides, the
+  Help Center, Med Alerts, Report a Bug, lab results, the logged-out screens.
+- The public site (home and category pages) is drawn at 390 and 1440; §1 and the handbook describe 375, 920
+  and 1240 only.
+- These maps exist on a local branch of beluga-ds that is not pushed yet (2026-12-08): the copies in
+  `knowledge/` are the only published version until the owner allows the push.
 
 **Inside the product:**
 
