@@ -1,7 +1,22 @@
 {
   "repository": "gorelikroman/beluga-ds",
-  "handbook": "docs/design-handbook",
+  "commit": "9ab32cb7",
+  "synced": "2026-12-08",
+  "watch": [
+    "docs/design-handbook"
+  ],
   "log": "docs/design-handbook/09-decisions.md",
-  "commit": "849f214f",
-  "synced": "2026-11-27"
+  "log_note": "Relative links below (08-design-review/, 10-fix-backlog.md, 17-…, 18-…) point into beluga-ds docs/design-handbook/. Node ids (1:877 …) are in the review collection file vdFkmYUE5h0ndTS9pfc2k8 unless another file is named.",
+  "copies": {
+    "docs/design-handbook/01-figma-map.md": "knowledge/figma-map.md",
+    "docs/design-handbook/01a-funnel-screens.md": "knowledge/funnel-screens.md",
+    "docs/design-handbook/01b-screens-registry.md": "knowledge/screens-registry.md",
+    "docs/design-handbook/02-tokens.md": "knowledge/tokens.md",
+    "docs/design-handbook/04-components.md": "knowledge/components.md",
+    "docs/design-handbook/05-design-rules.md": "knowledge/design-rules.md",
+    "docs/design-handbook/13-typography-roles-and-patterns.md": "knowledge/typography.md",
+    "docs/design-handbook/15-pattern-library.md": "knowledge/patterns.md",
+    "docs/design-handbook/16-spacing.md": "knowledge/spacing.md",
+    "docs/design-handbook/21-storybook-map.md": "knowledge/storybook-map.md"
+  }
 }
