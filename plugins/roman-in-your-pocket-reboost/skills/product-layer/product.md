@@ -14,7 +14,7 @@
 This layer is a **portable summary**. The canonical source is the Reboost design handbook in
 the `gorelikroman/reboost-ds` repository (`docs/design-handbook/`, captured from the live Figma
 2026-09-07; typography decided 2026-09-15; spacing 2026-09-28; My Account 2026-09-27 … 10-05).
-This summary was taken from reboost-ds commit `319a9a6e` on 2026-11-27 (handbook last changed
+This summary was taken from reboost-ds commit `9570a9ff` on 2026-11-27 (handbook last changed
 2026-10-05). `source.json` in this folder records the commit; Roman in your Pocket `scripts/sync_pack.py`
 compares it with reboost-ds and refreshes the layer.
 
@@ -22,7 +22,7 @@ compares it with reboost-ds and refreshes the layer.
   the handbook files named below and trust them over this summary. If they disagree, the
   handbook wins; point out the drift so this layer gets refreshed.
 - **When it is not** (the desktop app, claude.ai, another repository): work from this file and
-  `design-decisions.md`; say "Product: Reboost (summary layer, reboost-ds@319a9a6e)".
+  `design-decisions.md`; say "Product: Reboost (summary layer, reboost-ds@9570a9ff)".
 - **Refreshing this layer:** Roman in your Pocket `scripts/sync_pack.py
   plugins/roman-in-your-pocket-reboost --source ../reboost-ds`, run in the products repository
   (its README has the full command), replaces `design-decisions.md` with the
