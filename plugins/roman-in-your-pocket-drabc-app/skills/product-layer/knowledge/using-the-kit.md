@@ -27,7 +27,7 @@ npm install
 npm run storybook
 ```
 
-Storybook opens on http://localhost:6106.
+Storybook opens on http://localhost:6106. The deployed one: https://drabc-app-ds-storybook.vercel.app.
 
 Other tasks:
 

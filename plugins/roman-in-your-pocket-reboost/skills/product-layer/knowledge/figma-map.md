@@ -482,7 +482,6 @@ screens **cannot be trusted**.
   `TimelineStep`, `Menu`, `Sticky button` partially) — does not affect mockups.
 - The "Reboost DS" MCP connector referenced by `figma-agent-skills/reboost-ds.md` — built in
   `apps/ds-mcp/`, not deployed.
-- A deployed Storybook address — see [21-storybook-map.md](storybook-map.md).
 
 ## 15. What changed between 2026-09-07 and 2026-12-08
 
