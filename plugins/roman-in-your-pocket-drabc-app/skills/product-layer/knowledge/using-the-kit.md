@@ -46,12 +46,15 @@ npm run tokens             # regenerate src/tokens/generated.ts from the Figma e
 ├── AGENTS.md                 # rules for AI agents and for people: the source of truth for code
 ├── COMPONENT-MAP.md          # every component ↔ its Figma node
 ├── docs/
+│   ├── figma-map.md          # which Figma file, page and section holds what (read from live Figma)
+│   ├── storybook-map.md      # every Storybook entry ↔ story file ↔ component ↔ kit node (generated)
 │   ├── CONVENTIONS.md        # how a component and its stories are written
 │   ├── figma-drift-audit-2026-11-17.md   # code vs Figma kit vs decided rules
 │   ├── interaction-audit-2026-11-17.md   # motion and interaction audit
 │   └── build-brief-2026-11-17.md         # exact Figma values of the ten newest components
 ├── scripts/
 │   ├── build-tokens.mjs      # Figma export → src/tokens/generated.ts
+│   ├── build-storybook-map.py # story files + COMPONENT-MAP.md → docs/storybook-map.md
 │   └── figma-tokens-export.json
 ├── .storybook/               # web Storybook (Vite)
 ├── .rnstorybook/             # on-device Storybook
@@ -96,6 +99,8 @@ The package is private and not published to a registry yet.
 | Product rules and the owner's decisions log | plugin `roman-in-your-pocket-drabc-app` in `gorelikroman/roman-in-your-pocket-products` |
 | The kit (library) | Figma file `cu7GVLBrTiJUVxo4F9AhSL`, pages 🎨 Foundations, 🧩 UI KIT, 🧬 Molecules, 🏗 Organisms, 📐 Templates |
 | The screens | Figma file `3GnJD8QN587Y912O3F15Cx` |
+| Which page and section of either file holds what | [docs/figma-map.md](figma-map.md) |
+| Which Storybook entry shows which component | [docs/storybook-map.md](storybook-map.md) |
 
 When they disagree: **decision (rules pack) > Figma kit > code**.
 
@@ -109,8 +114,8 @@ claude plugin marketplace add gorelikroman/roman-in-your-pocket-products
 claude plugin install roman-in-your-pocket-drabc-app@roman-in-your-pocket-products
 ```
 
-The pack carries copies of `COMPONENT-MAP.md`, `docs/CONVENTIONS.md`, this README and the token
-export (its `knowledge/` folder), so they can be read where this repository is not available.
+The pack carries copies of `COMPONENT-MAP.md`, `docs/figma-map.md`, `docs/storybook-map.md`,
+`docs/CONVENTIONS.md`, this README and the token export (its `knowledge/` folder), so they can be read where this repository is not available.
 After changing one of them, refresh the pack: in `roman-in-your-pocket-products`, run
 `python3 ../roman-in-your-pocket/scripts/sync_pack.py plugins/roman-in-your-pocket-drabc-app --source ../drabc-app-ds`.
 

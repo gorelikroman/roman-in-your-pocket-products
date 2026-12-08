@@ -68,14 +68,14 @@ The truth lives in the Figma file; the skill reads it and never invents values.
 | Source | Link / path | Notes |
 |---|---|---|
 | Component library (design) | Figma library file "Ui-kit-Application-drABC", key `cu7GVLBrTiJUVxo4F9AhSL` — pages 🎨 Foundations `0:1` · 🧩 UI KIT `7:2` · 🧬 Molecules `7:3` · 🏗 Organisms `7:4` · 📐 Templates `7:5` | the only source of components, published as a library, with Code Connect for the 71 kit components; every component with its node: `knowledge/component-map.md`. This layer's edition of 2026-11-15 still listed the kit as pages of the screens file (`3066:2191` … `3097:2193`): the kit ids in `design-decisions.md` §3 are those older ones, see §10 |
-| Product design files | Figma file "Dr.ABC Reorder — Screens" (in older notes "Dr.ABC Application"), key `3GnJD8QN587Y912O3F15Cx` — page `Ready for Dev \| Phase 3` (`0:1`): the working section and the Jira-linked section, two rows below | every screen of the app; it uses the kit as a library |
+| Product design files | Figma file "Dr.ABC Reorder — Screens" (in older notes "Dr.ABC Application"), key `3GnJD8QN587Y912O3F15Cx` — 22 pages; the two that matter: `Ready for Dev` (`0:1`, the handoff) and `Ready For Review` (`2786:10507`, the working section); Phase 4 Weight Loss `4568:29082`, Phase 5 `6338:270400` | every screen of the app; it uses the kit as a library. Page by page and section by section, with node ids: `knowledge/figma-map.md` (read from live Figma 2026-12-08) |
 | Design tokens | Figma variables: `primitives` · `category` (9 modes) · `semantic` (mode `light`) · `dimensions` · `copy` (STRING, modes `de` default / `en`) | `legacy · …` collections are not used |
 | Token export for code | `drabc-app-ds` `scripts/figma-tokens-export.json` → `npm run tokens` → `src/tokens/generated.ts` (never edited by hand); copy of the export: `knowledge/tokens.json` | 88 semantic colours, 9 verticals, 30 text styles, spacing, radius, border width. Exported 2026-11-03 by `briefs/app-design-system/dev-handoff/build.mjs` (TS, CSS, DTCG JSON); reference page https://claude.ai/artifact/UbEhvgCias67ZyGQEgkinL |
 | Component code | repository `gorelikroman/drabc-app-ds`, package `dr-abc-ui` (React Native, Expo 54; private, not published to a registry): `import { ThemeProvider, Button } from 'dr-abc-ui'`; the app itself is `doktorabc-mobile` | how to install and use: `knowledge/using-the-kit.md`; how a component is written: `knowledge/code-conventions.md`; the app's i18n keys are the source of copy keys. Precedence: decision (this layer) > Figma kit > code |
-| Component docs / Storybook | Storybook 9 in `drabc-app-ds`: `npm run storybook` → http://localhost:6106 (web, React Native Web); `npm run storybook:ondevice` on a phone. No hosted URL recorded | entries `Components/<Code name>` (72 components), `Templates/…` (whole screens), foundations stories (colours, type, spacing, icons) |
+| Component docs / Storybook | Storybook 9 in `drabc-app-ds`: `npm run storybook` → http://localhost:6106 (web, React Native Web); `npm run storybook:ondevice` on a phone. No hosted URL recorded | groups Foundations (4 entries), Components (69), Templates (1, eleven screens); each entry with its stories, files and kit node: `knowledge/storybook-map.md` |
 | Icon set | `Icon/*` components on 🧩 UI KIT; outline, monochrome | icon tiles (`IconTile`) only where the kit component has them (`NavMenu`, `NotificationCard`); list rows use a bare icon |
-| Working section | page `Ready for Dev \| Phase 3` (`0:1`) → section „Ready for review“ `3168:4410` | edit and build here; `copy` mode `en` |
-| Jira-linked section | same page → section `4292:24466` (READY TO DEV) | Jira tickets link to its frames: **never delete or recreate a frame**; updated only by replacing frame contents from the working section; `copy` mode `de` |
+| Working section | page `Ready For Review` (`2786:10507`) → section „Phase 3 · Neues Design-System (Kopie)“ `3168:4410`, eleven sub-sections 01 · Home … 11 · Live Uber tracking | edit and build here; `copy` mode `en` |
+| Jira-linked section | page `Ready for Dev` (`0:1`) → section of the same name `4292:24466` (READY TO DEV), 43 sub-sections | Jira tickets link to its frames: **never delete or recreate a frame**; updated only by replacing frame contents from the working section; `copy` mode `de`. A third section of that name, `4859:46797` on `In Process`, is an older copy and not a source |
 | Not a source | pages `legacy · UI KIT`, `In process`; remote libraries; frames named „· OLD (hidden)“; owner reference frames `3167:*` (never modified, clone them) | components from there are replaced by kit ones, see §4 |
 
 Token roles the skill should know by name (values stay in the source):
@@ -440,7 +440,8 @@ frames prefixed `System reference · `; they follow the OS, not this system) · 
 
 ## 9. Working in the design file
 
-1. Build or edit only in the working section `3168:4410`. Never in `4292:24466`.
+1. Build or edit only in the working section `3168:4410` (page `Ready For Review`). Never in
+   `4292:24466` (page `Ready for Dev`). Where every page and section is: `knowledge/figma-map.md`.
 2. Start from the nearest existing screen of the same shell (§5) and from kit components.
 3. Set the frame's `category` mode to the vertical and check `copy` mode `de`.
 4. Bind everything: colours → `semantic`, spacing → `space` / `layout`, radius → `radius`, text →
@@ -493,10 +494,16 @@ colours, radii and names on loose layers of the working section only):
 - Code (`dr-abc-ui`, repository `drabc-app-ds`): in sync with the Figma kit as of 2026-11-17 except the gaps
   in the Notes column of `knowledge/component-map.md` (its README, 2026-11-28); not checked against the
   decisions of this layer since.
-- The kit moved out of the screens file into the library file `cu7GVLBrTiJUVxo4F9AhSL` (after 2026-11-15; the
-  component map read the library on 2026-11-17). The kit
-  node ids in `design-decisions.md` §3 and in older reviews are from the screens file; current ids are in
-  `knowledge/component-map.md`. Not yet re-verified in Figma for this layer (2026-12-08).
+- The kit moved out of the screens file into the library file `cu7GVLBrTiJUVxo4F9AhSL` (after 2026-11-15).
+  Read from live Figma on 2026-12-08: the library has the pages and component nodes that
+  `knowledge/component-map.md` lists (`knowledge/figma-map.md` §2). The kit node ids in
+  `design-decisions.md` §3 and in older reviews are still those of the screens file: replace them from the
+  component map when a row is next touched.
+- Counts that disagree (2026-12-08): the kit has 81 `semantic` variables and 29 text styles; the
+  `drabc-app-ds` README says 88 semantic colours and 30 text styles. The kit has no effect styles, as §2 says.
+- Screens that exist in Figma and that this layer does not describe yet: Phase 4 Weight Loss and the Test
+  Center (page `4568:29082`), Phase 5 — Diabetes Type 2, Asthma, Contraception, the AI agent (page
+  `6338:270400`). Their sections are in `knowledge/figma-map.md` §6–§7; §5 Patterns covers Phase 3 only.
 - `drabc-app-ds` `AGENTS.md` §5 says in-app copy is in the du-form; this layer decides formal Sie (CPY-1,
   hard rule 13). The layer wins; the repository's reminder needs the owner's correction.
 

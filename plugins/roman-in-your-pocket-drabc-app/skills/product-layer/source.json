@@ -1,13 +1,16 @@
 {
   "repository": "gorelikroman/drabc-app-ds",
-  "commit": "3c11d8b4",
+  "commit": "b7f9f6a7",
   "synced": "2026-12-08",
   "watch": [
     "AGENTS.md",
-    "docs/CONVENTIONS.md"
+    "docs/CONVENTIONS.md",
+    "docs/figma-map.md"
   ],
   "copies": {
     "COMPONENT-MAP.md": "knowledge/component-map.md",
+    "docs/figma-map.md": "knowledge/figma-map.md",
+    "docs/storybook-map.md": "knowledge/storybook-map.md",
     "README.md": "knowledge/using-the-kit.md",
     "docs/CONVENTIONS.md": "knowledge/code-conventions.md",
     "scripts/figma-tokens-export.json": "knowledge/tokens.json"

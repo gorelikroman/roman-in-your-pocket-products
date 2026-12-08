@@ -11,7 +11,9 @@ Application layer (Roman in your Pocket `SKILL.md` · Product layers):
 - `product.md` — the passport and the handbook: sources, every token with its value, components,
   patterns, voice, hard rules
 - `design-decisions.md` — the decisions log, grown by reviews
+- `knowledge/figma-map.md` — which Figma file, page and section holds what: the kit pages, the handoff and working sections, Phase 4 and 5, what is not a source
 - `knowledge/component-map.md` — every component: code name ↔ Figma node in the kit, variants, what it is, known gaps
+- `knowledge/storybook-map.md` — every Storybook entry: its stories, story file, component file and kit node; how to open Storybook
 - `knowledge/tokens.json` — the token export from the Figma variables (colours per vertical, text styles, spacing, radius)
 - `knowledge/using-the-kit.md` — the code kit: install, Storybook, how a component is used, repository layout
 - `knowledge/code-conventions.md` — how a component and its stories are written
