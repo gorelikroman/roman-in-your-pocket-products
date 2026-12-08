@@ -3,7 +3,7 @@
 > Loaded on top of the universal rules whenever work concerns Reboost (Roman in your Pocket `products/README.md`).
 > Only the product owner edits this file; builds and reviews propose changes.
 >
-> **Names:** Reboost · reboost · Reboost UI Kit · beluga-ds · reboost-ui · reboost-checkout ·
+> **Names:** Reboost · reboost · Reboost UI Kit · reboost-ds (formerly beluga-ds) · reboost-ui · reboost-checkout ·
 > helfy-platform-storybook — every name people use for this product in requests.
 >
 > Product owner: Roman · Design system owner: Roman · Last updated: 2026-12-08 ·
@@ -12,19 +12,19 @@
 ## 0. Source of truth — read this first
 
 This layer is a **portable summary**. The canonical source is the Reboost design handbook in
-the `gorelikroman/beluga-ds` repository (`docs/design-handbook/`, captured from the live Figma
+the `gorelikroman/reboost-ds` repository (`docs/design-handbook/`, captured from the live Figma
 2026-09-07; typography decided 2026-09-15; spacing 2026-09-28; My Account 2026-09-27 … 10-05).
-This summary was taken from beluga-ds commit `319a9a6e` on 2026-11-27 (handbook last changed
+This summary was taken from reboost-ds commit `9570a9ff` on 2026-11-27 (handbook last changed
 2026-10-05). `source.json` in this folder records the commit; Roman in your Pocket `scripts/sync_pack.py`
-compares it with beluga-ds and refreshes the layer.
+compares it with reboost-ds and refreshes the layer.
 
-- **When the beluga-ds repository is available** (the working directory, or a clone): read
+- **When the reboost-ds repository is available** (the working directory, or a clone): read
   the handbook files named below and trust them over this summary. If they disagree, the
   handbook wins; point out the drift so this layer gets refreshed.
 - **When it is not** (the desktop app, claude.ai, another repository): work from this file and
-  `design-decisions.md`; say "Product: Reboost (summary layer, beluga-ds@319a9a6e)".
+  `design-decisions.md`; say "Product: Reboost (summary layer, reboost-ds@9570a9ff)".
 - **Refreshing this layer:** Roman in your Pocket `scripts/sync_pack.py
-  plugins/roman-in-your-pocket-reboost --source ../beluga-ds`, run in the products repository
+  plugins/roman-in-your-pocket-reboost --source ../reboost-ds`, run in the products repository
   (its README has the full command), replaces `design-decisions.md` with the
   new `09-decisions.md`, refreshes the copies in `knowledge/`, records the commit, bumps the version
   and lists the handbook chapters that changed; then update the prose of this file for those
@@ -33,7 +33,7 @@ compares it with beluga-ds and refreshes the layer.
   (01), `tokens.md` (02), `components.md` (04), `design-rules.md` (05), `typography.md` (13),
   `patterns.md` (15), `spacing.md` (16), and the maps `funnel-screens.md` (01a), `screens-registry.md`
   (01b), `storybook-map.md` (21). When a value or a node id is needed, read the copy, not this summary.
-- **Inside beluga-ds, chapter 20 binds the critic** (`20-design-critic-binding.md`, 2026-10-05):
+- **Inside reboost-ds, chapter 20 binds the critic** (`20-design-critic-binding.md`, 2026-10-05):
   the project log is `09-decisions.md` — never create a `design-decisions.md` there and never run
   the bootstrap of the review method; the yardstick order is `05` §8 → `05` §4b + `09` → `15` →
   `13` → `16` → `05` §9 → the lenses; a just-built mockup gets the **light mode** (lenses 01 · 04 ·
@@ -53,7 +53,7 @@ Which handbook files each mode reads (all under `docs/design-handbook/`):
 | spec | `05-design-rules.md` §4b → `15-pattern-library.md` → `docs/error-states.md` | archetype anatomy, patterns, the error-state contract |
 | test | `05-design-rules.md` §8 → `docs/error-states.md` → `docs/upload-component-spec.md` → `10-fix-backlog.md` | blocking rules, state contracts, known defects |
 
-**The product's own skills.** beluga-ds ships Reboost-specific skills in `.claude/skills/`:
+**The product's own skills.** reboost-ds ships Reboost-specific skills in `.claude/skills/`:
 `prd-to-figma` (PRD → brief → UI schema → Figma → critic), `reboost-mockup` (one screen, popup
 or edit in Figma), `reboost-review` (the owner's review method against §4b and `09`),
 `reboost-setup` (Figma MCP and access check), `figma-add-icon`, `review-board`. Inside that
@@ -99,7 +99,7 @@ the same handbook. `refero-design` is for tasks with no Reboost pattern, never p
 | Product design files | handoff pages: funnel `42dzqhSYu8TNmywyhJJfOR` → `✅ READY TO DEV` (`0:1`, seven category lanes and twelve sections) · questionnaires `OscW6YOfVFHkhDVHUYR2Ro` → `✅ READY TO DEV` (`0:1`, 28 sections) · **My Account ALL** `cG25dEPqZo1coNEABUAIAk` → `Ready for DEV` (`0:1`, 20 sections) and `Help Center · Mobile · All content` (`2704:44095`) · home and category pages `VE2efeNtNTV6ajWSxXIo27` → `✅ READY TO DEV` (`0:1`, 15 sections; frames 390 and 1440) · marketing landing pages `fXtASbLKCsBMpVNIOJCMqj` → `LP Ready For Dev` · system emails `uRNCDrNIB5i9NO9SQsewmD` · marketing emails and the Email Design System `9N4zmBscVaBrpvmw4EpVRL` · PDF documents `7H3DZsbjty2yTuemTCczUs` · Back Office `5Y8sBaelgd1h6LZyNHl7pt` (its own `BO/*` components). Older or not a source: My Subscription `v39wDgVX92yl64SGbrpQEa`, Settings / My Account `kdVxqJLPU5UaZoiAKIudlF`, review collection `vdFkmYUE5h0ndTS9pfc2k8`, brand and marketing files | the map of all nineteen files: `knowledge/figma-map.md`; every funnel screen: `knowledge/funnel-screens.md`; every frame of the other handoff pages: `knowledge/screens-registry.md`. Chapters `17`–`19` still cite the My Account review page `fo Review PM` (`1:4`) |
 | Design tokens | `packages/ui/src/styles/globals.css` (+ `typography.css`, `fonts.css`); Figma collections 01 Primitives, 02 Semantic, 03 Sizing, 04 Category | "source of truth = Figma Variables"; snapshot in `02-tokens.md` |
 | Component code | `@sml-hub/reboost-ui` (`packages/ui`), `@sml-hub/reboost-checkout` (`packages/checkout`), GitHub Packages | consuming: `CONSUMING.md`; code rules: `AGENTS.md` |
-| Component docs / Storybook | https://beluga-ds-storybook.vercel.app (rebuilt on every push to `main` of beluga-ds); locally `pnpm storybook`, port 6006, source `apps/storybook` | 146 entries, 538 stories in 11 groups: Foundations, Primitives, Molecules, Domain, Commerce, Questionnaire, Navigation, Feedback, Patterns, Pilot Screens, Handoff. Entry ↔ story file ↔ component source ↔ kit node: `knowledge/storybook-map.md` |
+| Component docs / Storybook | https://beluga-ds-storybook.vercel.app (rebuilt on every push to `main` of reboost-ds); locally `pnpm storybook`, port 6006, source `apps/storybook` | 146 entries, 538 stories in 11 groups: Foundations, Primitives, Molecules, Domain, Commerce, Questionnaire, Navigation, Feedback, Patterns, Pilot Screens, Handoff. Entry ↔ story file ↔ component source ↔ kit node: `knowledge/storybook-map.md` |
 | Code Connect | `packages/ui/src/figma/*.figma.ts` — 241 connections | checkout package is out of scope; which entry is connected to which node: `knowledge/storybook-map.md` |
 | DS MCP server | `apps/ds-mcp` (`@sml-hub/ds-mcp`, not deployed): `get_component_inventory`, `get_tokens`, `get_policies`, `get_doctrine`, `search_knowledge`, `validate_design` | local: `DS_MCP_ALLOW_ANON=1 pnpm --filter @sml-hub/ds-mcp start` |
 | Icons | `@sml-hub/reboost-ui/icons` (116 icons); thin linear, stroke 1.5–2; 16 in rows, 24 standalone, 64–80 as popup illustration | |
@@ -314,7 +314,7 @@ Everything else that deviates is drift or an open question (§10), not an except
 ## 9. Working in the design file
 
 From `01-figma-map.md` §12–§13 (copy: `knowledge/figma-map.md`) and the repository's skills; inside
-beluga-ds the skills `reboost-mockup` and `prd-to-figma` carry out these steps.
+reboost-ds the skills `reboost-mockup` and `prd-to-figma` carry out these steps.
 
 1. Build on the PM's **own page** in the file the work belongs to (funnel `42dzqhSYu8TNmywyhJJfOR`,
    questionnaires `OscW6YOfVFHkhDVHUYR2Ro`, account `cG25dEPqZo1coNEABUAIAk`, public site
@@ -363,7 +363,7 @@ rule or the universal one:
   components (`BO/*`): neither is covered by this layer's rules, which describe the patient product.
 - The public site (home and category pages) is drawn at 390 and 1440; §1 and the handbook describe 375, 920
   and 1240 only.
-- The maps are on the beluga-ds branch `claude/figma-storybook-map` (pushed 2026-12-08), not merged into
+- The maps are on the reboost-ds branch `claude/figma-storybook-map` (pushed 2026-12-08), not merged into
   `main` yet: `source.json` records a commit of that branch.
 
 **Inside the product:**

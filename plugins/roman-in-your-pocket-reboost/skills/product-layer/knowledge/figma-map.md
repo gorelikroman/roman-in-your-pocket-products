@@ -1,4 +1,4 @@
-<!-- COPY of docs/design-handbook/01-figma-map.md in gorelikroman/beluga-ds. Edit the source, then run Roman in your Pocket scripts/sync_pack.py. -->
+<!-- COPY of docs/design-handbook/01-figma-map.md in gorelikroman/reboost-ds. Edit the source, then run Roman in your Pocket scripts/sync_pack.py. -->
 
 # Figma map — which files, what lives where, how to name things
 

@@ -1,12 +1,12 @@
 {
-  "repository": "gorelikroman/beluga-ds",
-  "commit": "319a9a6e",
+  "repository": "gorelikroman/reboost-ds",
+  "commit": "9570a9ff",
   "synced": "2026-12-08",
   "watch": [
     "docs/design-handbook"
   ],
   "log": "docs/design-handbook/09-decisions.md",
-  "log_note": "Relative links below (08-design-review/, 10-fix-backlog.md, 17-…, 18-…) point into beluga-ds docs/design-handbook/. Node ids (1:877 …) are in the review collection file vdFkmYUE5h0ndTS9pfc2k8 unless another file is named.",
+  "log_note": "Relative links below (08-design-review/, 10-fix-backlog.md, 17-…, 18-…) point into reboost-ds docs/design-handbook/. Node ids (1:877 …) are in the review collection file vdFkmYUE5h0ndTS9pfc2k8 unless another file is named.",
   "copies": {
     "docs/design-handbook/01-figma-map.md": "knowledge/figma-map.md",
     "docs/design-handbook/01a-funnel-screens.md": "knowledge/funnel-screens.md",

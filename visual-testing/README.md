@@ -30,10 +30,10 @@ STORIES='^primitives-button' npm run layout   # a subset by story id
 ```
 
 References are stored per product and browser: `screens/<product>/<browser>/<test>/plain.png`.
-They belong next to the product's code (in the Reboost case, the beluga-ds repository), not in
+They belong next to the product's code (in the Reboost case, the reboost-ds repository), not in
 this one; `screens/` and `reports/` are ignored here.
 
-## First run on Reboost (beluga-ds 9ccb91b, 2026-10-20)
+## First run on Reboost (reboost-ds 9ccb91b, 2026-10-20)
 
 349 stories × 2 widths = 698 renders in 2 min 45 s on one machine.
 
@@ -88,7 +88,7 @@ Example triage, `Commerce/CheckoutTotalCard/Collapsed`, phone:
 
 ## Next
 
-1. Put the Testplane config and references into beluga-ds and run both passes on its pull
+1. Put the Testplane config and references into reboost-ds and run both passes on its pull
    requests; a PR comment lists new findings and changed images.
 2. Page-level runs on staging (checkout flow, questionnaire) with real reflow and keyboard checks.
 3. Figma ↔ build: compare tokens and sizes from the Figma file with computed styles.
