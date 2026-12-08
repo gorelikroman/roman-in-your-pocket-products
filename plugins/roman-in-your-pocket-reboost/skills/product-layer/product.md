@@ -14,7 +14,7 @@
 This layer is a **portable summary**. The canonical source is the Reboost design handbook in
 the `gorelikroman/beluga-ds` repository (`docs/design-handbook/`, captured from the live Figma
 2026-09-07; typography decided 2026-09-15; spacing 2026-09-28; My Account 2026-09-27 … 10-05).
-This summary was taken from beluga-ds commit `9ab32cb7` on 2026-11-27 (handbook last changed
+This summary was taken from beluga-ds commit `319a9a6e` on 2026-11-27 (handbook last changed
 2026-10-05). `source.json` in this folder records the commit; Roman in your Pocket `scripts/sync_pack.py`
 compares it with beluga-ds and refreshes the layer.
 
@@ -22,7 +22,7 @@ compares it with beluga-ds and refreshes the layer.
   the handbook files named below and trust them over this summary. If they disagree, the
   handbook wins; point out the drift so this layer gets refreshed.
 - **When it is not** (the desktop app, claude.ai, another repository): work from this file and
-  `design-decisions.md`; say "Product: Reboost (summary layer, beluga-ds@9ab32cb7)".
+  `design-decisions.md`; say "Product: Reboost (summary layer, beluga-ds@319a9a6e)".
 - **Refreshing this layer:** Roman in your Pocket `scripts/sync_pack.py
   plugins/roman-in-your-pocket-reboost --source ../beluga-ds`, run in the products repository
   (its README has the full command), replaces `design-decisions.md` with the
@@ -99,7 +99,7 @@ the same handbook. `refero-design` is for tasks with no Reboost pattern, never p
 | Product design files | handoff pages: funnel `42dzqhSYu8TNmywyhJJfOR` → `✅ READY TO DEV` (`0:1`, seven category lanes and twelve sections) · questionnaires `OscW6YOfVFHkhDVHUYR2Ro` → `✅ READY TO DEV` (`0:1`, 28 sections) · **My Account ALL** `cG25dEPqZo1coNEABUAIAk` → `Ready for DEV` (`0:1`, 20 sections) and `Help Center · Mobile · All content` (`2704:44095`) · home and category pages `VE2efeNtNTV6ajWSxXIo27` → `✅ READY TO DEV` (`0:1`, 15 sections; frames 390 and 1440) · marketing landing pages `fXtASbLKCsBMpVNIOJCMqj` → `LP Ready For Dev` · system emails `uRNCDrNIB5i9NO9SQsewmD` · marketing emails and the Email Design System `9N4zmBscVaBrpvmw4EpVRL` · PDF documents `7H3DZsbjty2yTuemTCczUs` · Back Office `5Y8sBaelgd1h6LZyNHl7pt` (its own `BO/*` components). Older or not a source: My Subscription `v39wDgVX92yl64SGbrpQEa`, Settings / My Account `kdVxqJLPU5UaZoiAKIudlF`, review collection `vdFkmYUE5h0ndTS9pfc2k8`, brand and marketing files | the map of all nineteen files: `knowledge/figma-map.md`; every funnel screen: `knowledge/funnel-screens.md`; every frame of the other handoff pages: `knowledge/screens-registry.md`. Chapters `17`–`19` still cite the My Account review page `fo Review PM` (`1:4`) |
 | Design tokens | `packages/ui/src/styles/globals.css` (+ `typography.css`, `fonts.css`); Figma collections 01 Primitives, 02 Semantic, 03 Sizing, 04 Category | "source of truth = Figma Variables"; snapshot in `02-tokens.md` |
 | Component code | `@sml-hub/reboost-ui` (`packages/ui`), `@sml-hub/reboost-checkout` (`packages/checkout`), GitHub Packages | consuming: `CONSUMING.md`; code rules: `AGENTS.md` |
-| Component docs / Storybook | Storybook `apps/storybook` (`pnpm storybook`, port 6006; `scripts/sb.sh` leaves it running); no deployed URL | 146 entries, 538 stories in 11 groups: Foundations, Primitives, Molecules, Domain, Commerce, Questionnaire, Navigation, Feedback, Patterns, Pilot Screens, Handoff. Entry ↔ story file ↔ component source ↔ kit node: `knowledge/storybook-map.md` |
+| Component docs / Storybook | https://beluga-ds-storybook.vercel.app (rebuilt on every push to `main` of beluga-ds); locally `pnpm storybook`, port 6006, source `apps/storybook` | 146 entries, 538 stories in 11 groups: Foundations, Primitives, Molecules, Domain, Commerce, Questionnaire, Navigation, Feedback, Patterns, Pilot Screens, Handoff. Entry ↔ story file ↔ component source ↔ kit node: `knowledge/storybook-map.md` |
 | Code Connect | `packages/ui/src/figma/*.figma.ts` — 241 connections | checkout package is out of scope; which entry is connected to which node: `knowledge/storybook-map.md` |
 | DS MCP server | `apps/ds-mcp` (`@sml-hub/ds-mcp`, not deployed): `get_component_inventory`, `get_tokens`, `get_policies`, `get_doctrine`, `search_knowledge`, `validate_design` | local: `DS_MCP_ALLOW_ANON=1 pnpm --filter @sml-hub/ds-mcp start` |
 | Icons | `@sml-hub/reboost-ui/icons` (116 icons); thin linear, stroke 1.5–2; 16 in rows, 24 standalone, 64–80 as popup illustration | |
