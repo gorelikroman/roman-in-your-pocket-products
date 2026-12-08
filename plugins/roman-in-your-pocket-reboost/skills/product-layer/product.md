@@ -363,8 +363,8 @@ rule or the universal one:
   components (`BO/*`): neither is covered by this layer's rules, which describe the patient product.
 - The public site (home and category pages) is drawn at 390 and 1440; §1 and the handbook describe 375, 920
   and 1240 only.
-- These maps exist on a local branch of beluga-ds that is not pushed yet (2026-12-08): the copies in
-  `knowledge/` are the only published version until the owner allows the push.
+- The maps are on the beluga-ds branch `claude/figma-storybook-map` (pushed 2026-12-08), not merged into
+  `main` yet: `source.json` records a commit of that branch.
 
 **Inside the product:**
 
