@@ -49,6 +49,8 @@ Status is editorial (is this row a rule of the project). It is not an audit resu
 - 2026-11-11 — consistency board, round 2 (13 of 14 items): headers, section gap, display sizes, card outline + shadow, kit changes.
 - 2026-11-15 — rules board, round 3 (26 items): hard-rule list reviewed rule by rule (14 kept, 2 moved to warnings); open questions Q1–Q7, Q9, Q12 answered; Q8 kept open.
 - 2026-11-17 — chat: motion register (between restrained and playful, micro-animations with character), `Switch`, `SegmentedControl`, `Tabs` motion, press feedback, popover enter / exit (MOT-1 … MOT-7).
+- 2026-11-30 … 12-09 — build session "Phase 4 Weight Loss" (chat, 101 remarks): the plan widget on Home, the plan page, the funnel from category to thank-you, button shadow, `Glass`, the glass notification (COL-14 … 16, TYP-12, CMP-26 … 31, PAT-13 … 25, CPY-8 … 10, FIG-9 … 10, MOT-9). Recorded on 2026-12-10 from the owner's own summary of that session.
+- 2026-12-10 — owner's answers: Phase 4 Home and plan page go to 375 (FIG-9); the recommendation wording on the treatment-recommended card waits for Amit (Q13); `Log weight` style on the plan page not settled (Q14).
 
 ---
 
@@ -69,6 +71,9 @@ Status is editorial (is this row a rule of the project). It is not an audit resu
 | COL-11 | Light theme only | scope | `semantic` has one mode | — | confirmed (owner, 2026-10-07) |
 | COL-12 | Grey text keeps the nearest-colour mapping of 2026-11-10: former "secondary" text → `text/tertiary`, former "tertiary" (meta) → `text/disabled` | the look stays as the owner drew it | Notifications 01 `3168:8264` (meta line) | — | confirmed (owner, 2026-11-15 · round 3 · Q03) |
 | COL-13 | White label on the primary button is accepted in every vertical, below 4.5:1 included: base and Cannabis 3.25, Weight loss 2.80, Contraception 4.15, Asthma 3.53; and on the orange „Jetzt bezahlen“ 2.80 | brand decision | `Button` `3074:23952`; token export 2026-11-03 | — | confirmed (owner, 2026-11-15 · round 3 · Q07) |
+| COL-14 | Buttons in the action panel under a plan card (Update payment method, Pay now, See question) are `warning` orange (`interactive/warning` #F07A1A) with a white label | owner's own edit: green buttons on the green zone of Home disappeared | Phase 4 Home states | — | confirmed (owner, 2026-11-30 … 12-09 · chat) — extends COL-7 |
+| COL-15 | Weight-loss surfaces use the Weight loss `category` mode end to end: the Home widget (chart, line, ring, buttons), the plan page, the funnel | "use the category colour from the variables"; owner sample `6473:56316` | plan page `6504:58473` | the first plan page and the widget were base green | confirmed (owner, 2026-12-01 and 2026-12-09 · chat) — applies COL-5 |
+| COL-16 | The funnel header is a gradient, `gradient/from → gradient/to → fill/page` on a 375 × 610 rectangle, as in ED; never a flat fill | "we work with a gradient: the orange flows into white"; how production does it | choose treatment, Phase 4 | a flat orange header | confirmed (owner, 2026-11-30 … 12-09 · chat) |
 
 ## 2. Typography
 
@@ -85,6 +90,7 @@ Status is editorial (is this row a rule of the project). It is not an audit resu
 | TYP-9 | Line height and letter spacing are set in % inside text styles | scale with size | all text styles | — | confirmed (owner, 2026-10-07) |
 | TYP-10 | Crossed-out old price uses a strike style (`Caption · Strike`) | one way to show an old price | `PriceBlock` `3102:2275`; Home plan cards | `Body S · Strike` deleted 2026-11-10 (unused) | confirmed (owner, 2026-10-08 · F4; 2026-11-01 · f46) |
 | TYP-11 | Unused styles are deleted only at zero uses in the whole file; `UI/Label` and `UI/Button L` stay | `UI/Label` fits the V22 tabs | — | — | confirmed (owner, 2026-11-10 · T8) |
+| TYP-12 | Large numbers are Regular, never bold: hero number Poppins Regular 56, its unit Regular 24. Section titles stay TYP-5: no large bold section titles | owner's own edit on the widget ("the bold numbers are not great"); 2026-12-09: "I do not like very bold headings" | widget K `6430:56304` | a SemiBold hero number; bold "Your deliveries" titles in sketches | confirmed (owner, 2026-11-30 and 2026-12-09 · chat) |
 
 ## 3. Components
 
@@ -126,6 +132,12 @@ HowItWorks `4200:4493`. Deprecated: TabBar `3117:3568`, CardAction `3365:2467`.
 | CMP-17 | Header icon buttons are glass components: `IconButton` `glass-light` on a light page, `glass-dark` on brand, gradient or photo; back button is a 52 circle | iOS 26 look; same button on every screen | Mix 1 `4120:13980`, Home `4041:11533` | — | confirmed (owner, 2026-10-08 · Q7; 2026-10-28) |
 | CMP-18 | Notification card: unread = brand outline + dot, icon tile tinted by type, title 16 Medium; action-required → `Button S primary`, other actions → `Button S outline`; cancelled tile neutral | the owner's original looked better; CTAs must be visible | N10 card states `3168:8526` | — | confirmed (owner, 2026-10-08) |
 | CMP-25 | The unread dot on `NotificationCard` takes the colour of the notification type (green for a shipped order, orange for a failed payment…), as drawn now | owner keeps the current look | Notifications 01 `3168:8264` | — | confirmed (owner, 2026-11-15 · round 3 · Q12) |
+| CMP-26 | An important (primary) `Button` carries a shadow: inner (−2, −2) and (2, 2) radius 4, outer (0, 4) radius 16 in the button's tint | owner request, sample: the glass back button | kit `Button` (library not published yet) | primary buttons without it | confirmed (owner, 2026-12-09 · chat) — adds to SHP-5 |
+| CMP-27 | A white button that must work on white and on colour is `Glass`: fill white 100 %; stroke gradient white → brand 30 % → white; inner (−2, −2) radius 4 white 90 %; inner (2, 2) radius 8 brand 20 %; outer (0, 4) radius 16 dark brand 12 %, the shadow under the layer | owner chose "2 · Glass" and then set these values himself | kit `Button` Glass; „Message a doctor“ | — | confirmed (owner, 2026-12-09 · chat) |
+| CMP-28 | A notification on a coloured or gradient header is `Callout` style `glass`: white 18 %, blur 16, radius 24, padding 16; a round 48 icon in the tone; white text; primary and secondary buttons are white `Glass`, text buttons are white text | a pastel banner plus a separate orange button on the orange gradient did not work; owner chose `7291:712` over the white card | 21 plan states | the earlier embossed `Callout` recipe (Superseded) | confirmed (owner, 2026-12-09 · chat) |
+| CMP-29 | The questionnaire's „…“ menu and other overflow menus use the `NavMenu` row: a 16 icon in a white 32 circle, text 14, no chevrons, kit icons only | "not our icons, and very large" | menu `6633:65129` (variant C) | `ListItem` rows with 36 tiles and random icons | confirmed (owner, 2026-11-30 … 12-09 · chat) |
+| CMP-30 | The contact card on the plan page is an island: a doctor photograph and a gradient. There is no personal doctor; „Contact a doctor“ stays. Its buttons carry icons: headset for Customer Support, doctor for Message a doctor | "an island that breaks this feed of identical cards"; "we will have no personal doctor, but the contact section must be there" | `7209:85080` and the owner's version | a personal-doctor block; buttons without icons | confirmed (owner, 2026-11-30 … 12-09 · chat) |
+| CMP-31 | The treatment card shows the product: a render (the pen horizontal, a soft gradient into white) and the title name + dose („Wegovy® 0.5 mg“, Poppins SemiBold 16) above the instruction | "a photo of the medication would be great here"; "add the name and the dose" | „Your treatment“ `6527:59204`, the owner's version | — | confirmed (owner, 2026-12-09 · chat) |
 | CMP-19 | Active order card puts the **status** first: small product row, 6-segment progress (done = dark brand, current = bright brand), caption „Jetzt“ + large status, timestamp and next step | the user comes for the status | `ActiveOrderCard` `3241:3879`; owner reference `3167:48304` | — | confirmed (owner, 2026-10-08) |
 | CMP-20 | Snackbar is dark | contrast with the light page | `Snackbar` `3105:2326` | — | confirmed (owner, 2026-10-08 · E6) |
 | CMP-21 | Search: round filter icon button + a second row of sort dropdowns; search field has a brand submit button; one card per result | owner's search redesign `3167:46813` | `SearchFilterBar` `3116:3349`; `3334:29379` | — | confirmed (owner, 2026-10-08 · F3; 2026-11-01 · d6) |
@@ -186,6 +198,19 @@ HowItWorks `4200:4493`. Deprecated: TabBar `3117:3568`, CardAction `3365:2467`.
 | PAT-10 | Thank-you screen: brand gradient background bound to tokens; outline buttons | contrast fix | CALENDAR 01 `3313:11406` | — | confirmed (owner, 2026-11-01 · f37, f38) |
 | PAT-11 | Restyle keeps the owner's composition: swap components, tokens, text styles, spacing; never redraw or simplify. Matching an owner frame = copying his exact values | an agent once over-redrew How-it-works and Thank-you | owner frames `3167:*` | — | confirmed (owner, 2026-10-08) |
 | PAT-12 | Target look: ChatGPT iOS + iOS 26 — two backgrounds (white, light grey), white inset groups, monochrome outline icons without tiles in rows, flat primary button, quiet destructive actions, accent only for the primary button, links, toggles, selection, status | owner's reference | Plan detail `3168:11875` | where it differs from a later answer (links underlined, card outline + shadow), the later answer wins | confirmed (owner, 2026-10-26) |
+| PAT-13 | The Weight-loss plan card on Home is a dashboard of the person's progress, not an order card: kilograms lost as the hero number, a full-width chart with the start weight as a dashed line, the next injection with a small day ring, `Log weight`; the whole card opens the plan page | delivery comes once a month, the injection day matters more and gets a reminder: "a weight-loss app inside our app" | widget K `6430:56304` | cards built around product, price and delivery | confirmed (owner, 2026-11-30 … 12-09 · chat) |
+| PAT-14 | `Log weight` on Home sits directly under the chart: full width, size L 56, primary with the CMP-26 shadow, the scales icon | asked for three times in one day | `6473:56341` | a 108 × 40 button without an icon in the injection row | confirmed (owner, 2026-12-09 · chat) |
+| PAT-15 | States of the plan widget: a new delivery = the full delivery panel with six steps under the card (no one-line variant); action needed = a panel with the orange button (COL-14); injection today = a white row with a solid orange circle and a white bell (bell animation still to make); after a log: weight down · up · 5 kg milestone · not logged for long; the wellbeing check-in (PAT-20) | "how will we show notifications tied to this plan"; "injection today should be more noticeable" | `5284:64754`, `6440:56853` | a warm background on the injection row | confirmed (owner, 2026-11-30 … 12-09 · chat) |
+| PAT-16 | Plan page = variant A: a gradient header that holds the progress (number, chart, next injection, `Log weight` under the chart), then a "what's next" card, then the rest. Section titles are TYP-5. `Manage plan` is a neutral, non-sticky button at the end of the page and opens a sheet: pause · one-time order · cancel; never "end plan" as a direct action | "everything is very flat"; the next injection is "very important information" | Active `6504:58473`; 59 frames rebuilt | nine equal white cards; a sticky `Manage plan` | confirmed (owner, 2026-12-01 and 2026-12-09 · chat) — exception to CMP-3 for a management action |
+| PAT-17 | Plan page blocks: „Plan and deliveries“ is its own block (plan-type badge, product, price with the crossed-out amount, the two latest deliveries); „Plan and settings“ is a list of address · payment · pharmacy · help. No Questionnaire row, no „Next injection and dose“ section, no dose plan | "what task does this section solve?"; "you packed everything into one place"; "what happens when I tap here?" | plan page | a „Monthly plan“ row with a chevron and no screen | confirmed (owner, 2026-12-09 · chat) |
+| PAT-18 | Weight goal: the user types a target weight; the app answers with the time research suggests, or says the gap is too large and proposes a realistic goal. The user never picks the date. The goal is set from the plan page only | "it may raise interest in renewing the subscription" | goal sheet | a date picker for the result | confirmed (owner, 2026-11-30 … 12-09 · chat) |
+| PAT-19 | Logging weight uses a ruler scale exactly like the owner's reference, shown next to the previous value; the goal is typed in a field | the new weight is always close to the previous one | weight sheet | a ruler that differed from the reference | confirmed (owner, 2026-11-30 … 12-09 · chat) |
+| PAT-20 | Wellbeing check-in in the widget: „How are you feeling?“ two weeks after the start and after every dose change; All good / I have side effects → a report sheet | many subscriptions are cancelled because of side effects; the plan can be adjusted if the user tells | widget states | — | confirmed (owner, 2026-11-30 … 12-09 · chat) |
+| PAT-21 | The Weight-loss funnel follows how the website sells. Choose treatment: the name first, benefit bullets, the doctor's note as a small line under the dosage, a comparison table, a dose dropdown (production has it; the ticket's ban was an error — Amit). Choose plan in the website's order: header C (the question and a quiet product row: small photo, name, form, „Change“) → monthly subscription as the loudest card → one-time order → prescription only as a quiet row → price and dose table → FAQ. One option = one flat card, selected = the brand outline, radio on the left; the trust row stays. The progress dashes and the „Choose a plan“ title are not changed | "what matters less looks unnoticeable"; "a card in a card in a card with a radio inside"; the plan step looked like the step before | site capture `239:2`; `6562:61351`; header `6547:60956` | a large product photo on two steps in a row; every block at one weight | confirmed (owner, 2026-11-30 … 12-09 · chat) |
+| PAT-22 | Checkout is one screen, as ED in the app: one `Delivery` card with the address inside the chosen method → the price right after delivery → payment. `Cost breakdown` is a small neutral link at the bottom of the cart. Weight loss has no express delivery: one DHL row, no switch | "you piled everything up"; "Cost breakdown looks awful, it must be less noticeable" | Phase 4 checkout | a separate cost-breakdown card; an express toggle | confirmed (owner, 2026-11-30 … 12-09 · chat) |
+| PAT-23 | BMI calculator: two plain fields as on the website, no sliders and no gauge; it is a step of the questionnaire and a block on the category page | "do not make this AI slop; research first"; the site has it in both places | questionnaire step, category page | a decorative arc scale | confirmed (owner, 2026-11-30 … 12-09 · chat) |
+| PAT-24 | Questionnaire intro: the category gradient, a white title, a different icon per step, the current step highlighted. Questionnaire frames are 375 × 812; only those whose content needs it are taller | "hack work" `6613:63317`; "all screens are of different heights" | intro; 18 frames set to 812 | a grey screen with three identical steps | confirmed (owner, 2026-12-09 · chat) |
+| PAT-25 | The Weight-loss category page follows the owner's ED category composition: a full-width photograph, a white sheet with a large title and the CTA, the trust row, four promises, two plan cards, medical advice, FAQ | the copied page was "a parody" | `7052:72120` | `6580:61726` | confirmed (owner, 2026-11-30 … 12-09 · chat) |
 
 ## 8. States and feedback
 
@@ -209,6 +234,9 @@ HowItWorks `4200:4493`. Deprecated: TabBar `3117:3568`, CardAction `3365:2467`.
 | CPY-5 | Questionnaire and product copy come from the backend and are not edited in design | — | ED screens | — | confirmed (owner, 2026-10-08) |
 | CPY-6 | Delivery promise: DHL delivery in 2–4 days, the same everywhere | "that is the true one" | — | — | confirmed (owner, 2026-11-01 · f09) |
 | CPY-7 | Layer, frame, section names and annotations are English; generic names (`Frame 123`) are renamed by role | handoff to developers | renamed 785 layers 2026-11-10 | — | confirmed (owner, 2026-10-08; 2026-11-10 · H1) |
+| CPY-8 | No recommendation wording in the funnel: „Unsere Empfehlung“ / "Our recommendation" and „Basierend auf Ihren Antworten“ / "based on your questionnaire" are not allowed by law; follow what production says | owner: "cannot be done by law; go to the funnel and see production" | choose treatment (removed) | still on the treatment-recommended card — Q13 | confirmed (owner, 2026-11-30 … 12-09 · chat) |
+| CPY-9 | Dose wording: „Ihr Arzt prüft Ihre Angaben und passt die Dosierung bei Bedarf an.“ / "Your doctor checks and approves your dose"; never "the doctor prescribes the dose" | Amit's correction (Slack), applied on the owner's yes | a `copy` variable, 130 texts | — | confirmed (owner, 2026-12-09 · chat) |
+| CPY-10 | Every string follows the active language mode; prices and dates are variables too (`en`: `€172.73`, `x1 €230.30`, `Oct 2 – Nov 24`) | "not all the text is English although the mode is English" | Phase 4 plan states | German prices and dates typed without variables | confirmed (owner, 2026-12-09 · chat) |
 
 ## 10. Figma process
 
@@ -222,6 +250,8 @@ HowItWorks `4200:4493`. Deprecated: TabBar `3117:3568`, CardAction `3365:2467`.
 | FIG-6 | One agent writes to the Figma file at a time | parallel writes corrupt each other | — | — | confirmed (owner) |
 | FIG-8 | Home: the working frame `4041:12277` is right; the duplicate „10 € sichern“ block in its Jira copy `4292:29906` goes at the next sync | the copy repeats the header promo | `4041:12277` | Jira copy `4292:29906` | confirmed (owner, 2026-11-15 · round 3 · Q04) |
 | FIG-7 | All layout bugs found are fixed (overlaps, clipped headings, untranslated strings) | — | Home `4041:11533` (fixed 2026-11-10) | Plan „Change“, Category FAQ overlap (German render) | confirmed (owner, 2026-11-10 · H3) |
+| FIG-9 | Every frame is 375 wide, Phase 4 and the new Home included | "everything must be done in 375"; 2026-12-10: convert | — | Phase 4 Home and plan page are still 402 | confirmed (owner, 2026-12-10) |
+| FIG-10 | Real renders in every product slot (Wegovy, Mounjaro, the tablet boxes); never a placeholder tile. A new unique screen starts with references (Mobbin) and with a comparison against the website; a comparison is delivered as a table with an answer field per item before anything is drawn (Test Center: 137 items) | "I want to see photos, not placeholders"; "look for references first"; "compare everything with production before starting" | — | — | confirmed (owner, 2026-11-30 … 12-09 · chat) |
 
 ---
 
@@ -237,6 +267,7 @@ HowItWorks `4200:4493`. Deprecated: TabBar `3117:3568`, CardAction `3365:2467`.
 | MOT-6 | Every pressable gives feedback while the finger is down: colour plus a small scale that springs back; checkbox, radio and switch included | nothing changed under the finger on three controls | — | — | confirmed (owner, 2026-11-17 · chat: "do what you propose") |
 | MOT-7 | Dropdown lists and the calendar fade in and drop into place, leave faster; no bounce | they appeared and vanished in one frame | `Dropdown` `3084:2367`, `DatePicker` `3085:2699` | — | confirmed (owner, 2026-11-17 · chat: "do what you propose") |
 | MOT-8 | A change from the keyboard is a cut; nothing animates on first paint; reduced motion = instant change with the state still visible | Roman in your Pocket lens 09 | — | — | candidate |
+| MOT-9 | Product intro on choose treatment: the pen rises from below while turning once in 1.8 s (smaller at the bottom, its final size at rest), rendered with motion blur; the interface arrives with it (gradient 0–0.5 s, header 0.10–0.55 s with an 8 pt shift, card 0.15–0.70 s); afterwards the pen floats up and down very slowly. Both the arrival and the turn stay | "we would make such animations for every product"; without motion blur "it looks unreal"; two turns were too many | choose treatment, Phase 4 (Blender render) | — | confirmed (owner, 2026-11-30 … 12-09 · chat) |
 
 ## Open questions for the project owner
 
@@ -262,6 +293,19 @@ Numbers are never reused. Answered questions stay listed with their answer.
     screen is 375. Decided in its own thread.
 11. **Copywriter:** final German for the `t+` keys.
 12. ~~Unread dot colour~~ — answered 2026-11-15: colour by notification type (CMP-25).
+13. **Recommendation wording** on the treatment-recommended card („Unsere Empfehlung“, „Basierend
+    auf Ihren Antworten“) against CPY-8 — the owner asks Amit (2026-12-10).
+14. **`Log weight` on the plan page:** outline (owner, 2026-12-01) or primary as in variant A
+    (chosen 2026-12-09). Asked on 2026-12-10; the owner chose "something else" and has not said
+    what yet. On Home it is primary (PAT-14).
+15. **"A button with a pen"** in the next-injection row (the bell was unclear): the pencil
+    (`Icon/edit`, drawn) or the injection pen.
+16. **Phase 4, unanswered in the session:** a dose picker on the boards whose notes still say "No
+    dose picker"; the data-protection line on the questionnaire intro (not on the website); Start /
+    Today / Goal under the chart in variant A; the funnel gradient by tokens or by the website's
+    values (#F59200, 320 and 470 px); second-level screens „Deliveries“ and „Help and questions“;
+    what the category header shows where the source photo has the pen (banned in MOB-132); the
+    28 important differences between the Test Center and the website.
 
 ## Tolerated exceptions
 
@@ -303,6 +347,11 @@ rules in `product.md` §6).
 13. UI copy German (Sie), bound to `copy` variables; layer names English (CPY-1, CPY-4, CPY-7).
 14. A restyle keeps the owner's composition and copies his exact values (PAT-11).
 
+Added on 2026-12-10 from the owner's Phase 4 session, outside the 2026-11-15 board:
+
+15. No recommendation wording in the funnel; the owner says the law does not allow it (CPY-8, Q13).
+16. Every frame is 375 wide (FIG-9); `Manage plan` is the one non-sticky exception to rule 6 (PAT-16).
+
 Moved to warnings on 2026-11-15 (the critic reports them, a human decides): brand lime used as a
 text colour (COL-1, COL-3); a frame of the Jira-linked section deleted or recreated (FIG-1).
 
@@ -322,4 +371,10 @@ text colour (COL-1, COL-3); a frame of the Jira-linked section deleted or recrea
 | Large left title on account screens | centred `NavBar` title (HDR-2) | 2026-11-11 |
 | Header title always H3 20 SemiBold (F5 of 2026-10-08) | TYP-6, HDR-3 | 2026-11-10 |
 | Button L = 52 | L = 56 (CMP-1) | 2026-10-28 |
+| Tab bar with a `New order` button, eleven variants (exploration of 2026-09-30) | no tab bar: burger → `NavMenu`, floating „Neue Bestellung“ (HDR-7) | 2026-10-08 |
+| Accordions as a numbered list with a round +/− control; category header that shows only "back" and grows a title and tabs on scroll (exploration of 2026-09-30) | `AccordionItem` rows in one card (CMP-9); `NavBar` with title (HDR-2) | 2026-10-08 / 2026-11-11 |
+| A scale of 1 / 3 / 6-month plans in the Weight-loss widget | only the monthly subscription exists | 2026-11-30 |
+| `Log weight` stays green next to the orange action button | the widget follows the category colours (COL-15) | 2026-12-09 |
+| Embossed `Callout` on the plan header (blur 16, inner shadows, shadow (0, 4) r16, gradient stroke) | `Callout` style `glass` (CMP-28) | 2026-12-09 |
+| Plan page of 2026-12-01: progress inside a card, `Log weight` outline | variant A (PAT-16); the button's style is Q14 | 2026-12-09 |
 | Display heading 26 px | Display 22 / 24 / 30 (TYP-3) | 2026-11-11 |
