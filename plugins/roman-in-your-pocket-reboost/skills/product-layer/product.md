@@ -478,9 +478,10 @@ rule or the universal one:
   approved the page with it; the wording awaits legal review.
 - `Home/Quote · Desktop L` exists only in the home file, not in the UI Kit (hard rule 1); caps
   labels at 14 on desktop have no kit style.
-- Reported by the build sessions, not verified from here: the category research
-  (`docs/category-research/`, `deep-pass-method.md`) is on the reboost-ds branch
-  `category-pages-handoff-2026-11`, not on `main`.
+- The category research (`docs/category-research/`, `deep-pass-method.md`) is not on GitHub:
+  the build sessions name the reboost-ds branch `category-pages-handoff-2026-11`, and on
+  2026-12-10 the repository had neither that branch nor the folder on `main`. It exists only on
+  the owner's machine until it is pushed.
 - Unanswered in the sessions: the trust-strip variant; the Support block variant; a Start
   button on the ED cards; front renders for Sermorelin Troche, Sildenafil + Tadalafil Troche,
   Foundayo Pill and Wegovy Pill; medical review of the ED carousel leads; the questions Q1–Q11
