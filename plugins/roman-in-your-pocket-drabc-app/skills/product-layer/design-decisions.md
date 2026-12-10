@@ -50,7 +50,7 @@ Status is editorial (is this row a rule of the project). It is not an audit resu
 - 2026-11-15 — rules board, round 3 (26 items): hard-rule list reviewed rule by rule (14 kept, 2 moved to warnings); open questions Q1–Q7, Q9, Q12 answered; Q8 kept open.
 - 2026-11-17 — chat: motion register (between restrained and playful, micro-animations with character), `Switch`, `SegmentedControl`, `Tabs` motion, press feedback, popover enter / exit (MOT-1 … MOT-7).
 - 2026-11-30 … 12-09 — build session "Phase 4 Weight Loss" (chat, 101 remarks): the plan widget on Home, the plan page, the funnel from category to thank-you, button shadow, `Glass`, the glass notification (COL-14 … 16, TYP-12, CMP-26 … 31, PAT-13 … 25, CPY-8 … 10, FIG-9 … 10, MOT-9). Recorded on 2026-12-10 from the owner's own summary of that session.
-- 2026-12-10 — owner's answers: Phase 4 Home and plan page go to 375 (FIG-9); the recommendation wording on the treatment-recommended card waits for Amit (Q13); `Log weight` style on the plan page not settled (Q14).
+- 2026-12-10 — owner's answers: Phase 4 Home and plan page go to 375 (FIG-9); the recommendation wording on the treatment-recommended card waits for Amit (Q13); `Log weight` on the plan page is the filled primary (Q14).
 
 ---
 
@@ -201,7 +201,7 @@ HowItWorks `4200:4493`. Deprecated: TabBar `3117:3568`, CardAction `3365:2467`.
 | PAT-13 | The Weight-loss plan card on Home is a dashboard of the person's progress, not an order card: kilograms lost as the hero number, a full-width chart with the start weight as a dashed line, the next injection with a small day ring, `Log weight`; the whole card opens the plan page | delivery comes once a month, the injection day matters more and gets a reminder: "a weight-loss app inside our app" | widget K `6430:56304` | cards built around product, price and delivery | confirmed (owner, 2026-11-30 … 12-09 · chat) |
 | PAT-14 | `Log weight` on Home sits directly under the chart: full width, size L 56, primary with the CMP-26 shadow, the scales icon | asked for three times in one day | `6473:56341` | a 108 × 40 button without an icon in the injection row | confirmed (owner, 2026-12-09 · chat) |
 | PAT-15 | States of the plan widget: a new delivery = the full delivery panel with six steps under the card (no one-line variant); action needed = a panel with the orange button (COL-14); injection today = a white row with a solid orange circle and a white bell (bell animation still to make); after a log: weight down · up · 5 kg milestone · not logged for long; the wellbeing check-in (PAT-20) | "how will we show notifications tied to this plan"; "injection today should be more noticeable" | `5284:64754`, `6440:56853` | a warm background on the injection row | confirmed (owner, 2026-11-30 … 12-09 · chat) |
-| PAT-16 | Plan page = variant A: a gradient header that holds the progress (number, chart, next injection, `Log weight` under the chart), then a "what's next" card, then the rest. Section titles are TYP-5. `Manage plan` is a neutral, non-sticky button at the end of the page and opens a sheet: pause · one-time order · cancel; never "end plan" as a direct action | "everything is very flat"; the next injection is "very important information" | Active `6504:58473`; 59 frames rebuilt | nine equal white cards; a sticky `Manage plan` | confirmed (owner, 2026-12-01 and 2026-12-09 · chat) — exception to CMP-3 for a management action |
+| PAT-16 | Plan page = variant A: a gradient header that holds the progress (number, chart, next injection, `Log weight` under the chart as the filled primary), then a "what's next" card, then the rest. Section titles are TYP-5. `Manage plan` is a neutral, non-sticky button at the end of the page and opens a sheet: pause · one-time order · cancel; never "end plan" as a direct action | "everything is very flat"; the next injection is "very important information" | Active `6504:58473`; 59 frames rebuilt | nine equal white cards; a sticky `Manage plan` | confirmed (owner, 2026-12-01 and 2026-12-09 · chat) — exception to CMP-3 for a management action |
 | PAT-17 | Plan page blocks: „Plan and deliveries“ is its own block (plan-type badge, product, price with the crossed-out amount, the two latest deliveries); „Plan and settings“ is a list of address · payment · pharmacy · help. No Questionnaire row, no „Next injection and dose“ section, no dose plan | "what task does this section solve?"; "you packed everything into one place"; "what happens when I tap here?" | plan page | a „Monthly plan“ row with a chevron and no screen | confirmed (owner, 2026-12-09 · chat) |
 | PAT-18 | Weight goal: the user types a target weight; the app answers with the time research suggests, or says the gap is too large and proposes a realistic goal. The user never picks the date. The goal is set from the plan page only | "it may raise interest in renewing the subscription" | goal sheet | a date picker for the result | confirmed (owner, 2026-11-30 … 12-09 · chat) |
 | PAT-19 | Logging weight uses a ruler scale exactly like the owner's reference, shown next to the previous value; the goal is typed in a field | the new weight is always close to the previous one | weight sheet | a ruler that differed from the reference | confirmed (owner, 2026-11-30 … 12-09 · chat) |
@@ -295,9 +295,8 @@ Numbers are never reused. Answered questions stay listed with their answer.
 12. ~~Unread dot colour~~ — answered 2026-11-15: colour by notification type (CMP-25).
 13. **Recommendation wording** on the treatment-recommended card („Unsere Empfehlung“, „Basierend
     auf Ihren Antworten“) against CPY-8 — the owner asks Amit (2026-12-10).
-14. **`Log weight` on the plan page:** outline (owner, 2026-12-01) or primary as in variant A
-    (chosen 2026-12-09). Asked on 2026-12-10; the owner chose "something else" and has not said
-    what yet. On Home it is primary (PAT-14).
+14. ~~`Log weight` on the plan page: outline or primary~~ — answered 2026-12-10: the filled
+    primary, as in variant A and on Home (PAT-14, PAT-16).
 15. **"A button with a pen"** in the next-injection row (the bell was unclear): the pencil
     (`Icon/edit`, drawn) or the injection pen.
 16. **Phase 4, unanswered in the session:** a dose picker on the boards whose notes still say "No
@@ -376,5 +375,5 @@ text colour (COL-1, COL-3); a frame of the Jira-linked section deleted or recrea
 | A scale of 1 / 3 / 6-month plans in the Weight-loss widget | only the monthly subscription exists | 2026-11-30 |
 | `Log weight` stays green next to the orange action button | the widget follows the category colours (COL-15) | 2026-12-09 |
 | Embossed `Callout` on the plan header (blur 16, inner shadows, shadow (0, 4) r16, gradient stroke) | `Callout` style `glass` (CMP-28) | 2026-12-09 |
-| Plan page of 2026-12-01: progress inside a card, `Log weight` outline | variant A (PAT-16); the button's style is Q14 | 2026-12-09 |
+| Plan page of 2026-12-01: progress inside a card, `Log weight` outline | variant A (PAT-16); `Log weight` is the filled primary (Q14, answered 2026-12-10) | 2026-12-09 / 12-10 |
 | Display heading 26 px | Display 22 / 24 / 30 (TYP-3) | 2026-11-11 |
