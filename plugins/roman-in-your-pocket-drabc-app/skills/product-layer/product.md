@@ -8,7 +8,7 @@
 > dr-abc-ui · drabc-app-ds · "мобильное приложение Dr.ABC" · Figma file "Dr.ABC Application" — every name people
 > use for this product in requests. The DoktorABC **website** and **Reboost** are different products.
 >
-> Product owner: Roman · Design system owner: Roman · Last updated: 2026-12-08 ·
+> Product owner: Roman · Design system owner: Roman · Last updated: 2026-12-10 ·
 > Decisions log: `design-decisions.md` (this folder)
 >
 > **This layer is the handbook** — there is no separate one. Rules describe the decided target
@@ -182,6 +182,7 @@ Do not use `radius/component/*` (deprecated), `radius/surface/nested-16` (its va
 | Selected option, selected card | 1.5 | `border-width/selected` |
 | Focus, error | 2 | `border-width/strong` |
 | Shadow levels | three: **card** 0 / 2 / 12, black 5 % · **bottom bar** 0 / −4 / 16, black 8 % (as on `StickyBottomBar`) · **floating** 0 / 4 / 24, black 25 % (as on `NavMenu`; menus, floating button) | effect styles (values confirmed by the owner 2026-11-15) — not created yet (§10) |
+| Button depth (owner, 2026-12-09) | **primary button**: inner (−2, −2) and (2, 2) r4, outer (0, 4) r16 in the button's tint (CMP-26) · **white `Glass` button**: fill white, stroke gradient white → brand 30 % → white, inner (−2, −2) r4 white 90 %, inner (2, 2) r8 brand 20 %, outer (0, 4) r16 dark brand 12 % (CMP-27) | on the kit's `Button` variants; six category and six semantic tokens added; library not published yet (§10) |
 
 ## 3. Voice and terms
 
@@ -296,6 +297,14 @@ working section `3168:4410`.
 - **Reference:** Category ED `4075:14790`
 - **Decisions log rows:** TYP-3 · TYP-4 · PAT-8 · CMP-9 · PAT-7
 
+### Weight loss: plan widget, plan page, funnel (Phase 4)
+- **Use when:** anything for a Weight-loss subscriber or buyer. Recorded on 2026-12-10 from the owner's corrections in the Phase 4 build session; the frames have not been through a review yet (§10)
+- **Structure — the widget on Home:** a dashboard of the person's progress, not of the order: kilograms lost (Poppins Regular 56, unit Regular 24) → full-width chart with the start weight dashed → `Log weight` under the chart (full width, L 56, primary with shadow, scales icon) → next injection with a day ring; category colours throughout; the whole card opens the plan page. States: delivery (full six-step panel under the card), action needed (panel, orange button), injection today (white row, solid orange circle with a white bell), after a log (down · up · 5 kg · long gap), wellbeing check-in two weeks in and after every dose change
+- **Structure — the plan page (variant A):** gradient header holding the progress (number, chart, next injection, `Log weight` as the filled primary) → a notification as `Callout` `glass` when there is one → "what's next" card → treatment card (render, name + dose, instruction) → „Plan and deliveries“ → contact island (doctor photograph, gradient, buttons with icons; no personal doctor) → „Plan and settings“ list (address · payment · pharmacy · help) → `Manage plan`, neutral and not sticky, opening a sheet: pause · one-time order · cancel. Goal: typed target, the app names the realistic time; set here only. Weight log: ruler sheet
+- **Structure — the funnel:** follows the website and is compared with production before drawing. Category page in the ED composition (photo, white sheet with title and CTA, trust, four promises, two plan cards, medical advice, FAQ, BMI block) → questionnaire (intro on the category gradient; BMI step with two plain fields; frames 375 × 812) → choose treatment (gradient header, product intro animation, name first, bullets, small doctor's note, comparison table, dose dropdown) → choose plan (quiet product row; monthly subscription loudest; one-time order; prescription only quiet; price and dose table; FAQ; flat cards, radio left) → checkout on one screen (address inside `Delivery`, price after delivery, `Cost breakdown` as a quiet link, no express) → thank you. Only the monthly subscription exists. No recommendation wording (CPY-8)
+- **Reference:** widget K `6430:56304` · plan page Active `6504:58473` · glass notification `7291:712` · category page `7052:72120` · Figma page „Phase 4 Weight Loss“
+- **Decisions log rows:** PAT-13 … PAT-25 · COL-14 … COL-16 · TYP-12 · CMP-26 … CMP-31 · CPY-8 … CPY-10 · FIG-9 · FIG-10 · MOT-9 · open questions 13–16
+
 ### Home
 - **Use when:** the app's start screen
 - **Structure:** brand header → category tiles (Display 22 titles, Caption subtitles) → How it works (`HowItWorks`) → treatments → FAQ → floating „Neue Bestellung“ → navy footer. **Being redesigned by the owner** (draft `4995:72760`: a green zone that grows with an active order; layout and notice options not chosen) — do not derive new rules from Home until he picks
@@ -388,6 +397,14 @@ method §4.5), except the tolerated pieces listed in `design-decisions.md`.
 13. UI copy is German (Sie), bound to `copy` variables; layer and frame names are English.
 14. Restyling an owner screen changes components, tokens, text styles and spacing only — never the
     composition or the content. Matching an owner frame means copying his exact values.
+
+Added on 2026-12-10 from the owner's Phase 4 session (not part of the 2026-11-15 board):
+
+15. No recommendation wording in the funnel — „Unsere Empfehlung“, „Basierend auf Ihren Antworten“
+    and their translations: the owner says the law does not allow it (CPY-8). One card still
+    carries it until Amit answers (open question 13).
+16. Every frame is 375 wide (FIG-9). Rule 6 has one named exception: a management action at the
+    end of a page (`Manage plan`) is a neutral, non-sticky button (PAT-16).
 
 Product warnings (listed; a human accepts or rejects): German text that wraps or clips; a flow
 without loading / error / empty states; a toast used for a blocking error; more than one filled
@@ -501,13 +518,22 @@ colours, radii and names on loose layers of the working section only):
   component map when a row is next touched.
 - Counts that disagree (2026-12-08): the kit has 81 `semantic` variables and 29 text styles; the
   `drabc-app-ds` README says 88 semantic colours and 30 text styles. The kit has no effect styles, as §2 says.
-- Screens that exist in Figma and that this layer does not describe yet: Phase 4 Weight Loss and the Test
-  Center (page `4568:29082`), Phase 5 — Diabetes Type 2, Asthma, Contraception, the AI agent (page
-  `6338:270400`). Their sections are in `knowledge/figma-map.md` §6–§7; §5 Patterns covers Phase 3 only.
+- Phase 4 Weight Loss is described in §5 since 2026-12-10, from the owner's corrections in its build
+  session, not from a review of every frame. Still to do there: the Home and plan-page frames are 402
+  wide (decided: 375, FIG-9); the recommendation wording on the treatment-recommended card (Q13); the
+  bell animation on "injection today"; the kit changes of 2026-12-09 (primary-button shadow, `Glass`,
+  `Callout` `glass`, six category and six semantic tokens) are in the library file, which has not been
+  published; the three effect styles of §2 still do not exist and the button depth is not one of them.
+- Test Center (page `4568:29082`): compared with the website on the owner's request — 137 items in a
+  table with an answer field, 28 of them important — and waiting for his answers; nothing is drawn.
+- Screens that exist in Figma and that this layer does not describe yet: Phase 5 — Diabetes Type 2,
+  Asthma, Contraception, the AI agent (page `6338:270400`). Their sections are in
+  `knowledge/figma-map.md` §6–§7.
 - `drabc-app-ds` `AGENTS.md` §5 says in-app copy is in the du-form; this layer decides formal Sie (CPY-1,
   hard rule 13). The layer wins; the repository's reminder needs the owner's correction.
 
 **Open questions for the owner** (numbered in `design-decisions.md`; Q1–Q7, Q9 and Q12 were
 answered on 2026-11-15, Q8 on 2026-11-17): Home
 layout and category deck (Q10, decided in its own thread) · German copy for `t+` keys (Q11,
-copywriter).
+copywriter) · recommendation wording on the treatment-recommended card (Q13, Amit) · pencil or injection pen in the next-injection row (Q15) · the
+unanswered Phase 4 items (Q16).

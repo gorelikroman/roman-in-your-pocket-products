@@ -6,7 +6,7 @@
 > **Names:** Reboost · reboost · Reboost UI Kit · reboost-ds (formerly beluga-ds) · reboost-ui · reboost-checkout ·
 > helfy-platform-storybook — every name people use for this product in requests.
 >
-> Product owner: Roman · Design system owner: Roman · Last updated: 2026-12-08 ·
+> Product owner: Roman · Design system owner: Roman · Last updated: 2026-12-10 ·
 > Decisions log: `design-decisions.md` (this folder, a snapshot).
 
 ## 0. Source of truth — read this first
@@ -232,6 +232,91 @@ above the order tracker → two bottom-sheet popups, the second with `Forms/File
 button) on `surface/success`. Notifications: *Order & Plan* shows a locked Email row with a
 tooltip; *Medication reminders* has no channel toggles, only a line and "Manage reminders".
 
+### The public site: home and category pages
+
+> The owner's corrections in four build sessions, 2026-10-18 … 2026-12-07, and his answers of
+> 2026-12-10 (Figma `VE2efeNtNTV6ajWSxXIo27`). **Not in the handbook yet** (§10). Where a later
+> correction contradicts an earlier one, the later one is recorded. Frames: mobile 390, desktop
+> 1440. Motion: §7.
+
+**Every category has its own page.** The six-category template of 2026-11-21 was withdrawn by
+the owner on 2026-11-29: unique pages, "not an owl stretched over a globe". Shared mechanics
+only: header, first screen, product cards, "Help me choose", the reviews component, FAQ,
+footer. A script may place the mechanics; the sections that argue are written per category from
+its checklists and personas (the critic's lens 04 · A page family shares mechanics, not
+content, and `method/research-method.md`). The craft reference is the hand-made WL and ED
+pages; work continues from the version the owner edited by hand, never from an earlier one.
+
+- **First screen** as on WL and ED: photo, headline, subhead; the ticked points and the two
+  buttons sit directly under the hero in the sheet and are visible without scrolling (WL:
+  headline, three points, both buttons and "Due today: $0" within the first 754 px). No chips
+  and no price line inside the hero.
+- **Order below it:** products right under the first-screen points → on WL the calculator
+  directly under the product carousel → a style photograph of people within the first third →
+  the price block → "Your treatment in 3 steps" (the existing widget: three photo cards 01–03
+  and a button) right after the price → the wishes ("What do you want back?") → "What people
+  expected. What happened." in the ED Before / After format → reviews → "Help me choose" →
+  FAQ.
+- **Products.** Up to three: tiles without scrolling, the lead form large and two small,
+  built from the kit's product card (`Card / …`, `Home/Product label`, `Pill row`), never from
+  hand-made frames. More than three: a carousel, each carousel with its own heading (ED:
+  "Before sex" / "Every day", 24, centred). Card standard `5016:15471` (331 × 484; Hair 508;
+  Self-care 452), closing card `5016:15493`; front-view renders only, from `~/RenderLibrary`
+  (a card always has a picture); labels by the text style `UI/Badge Small`. In the pill blocks
+  the product picture sits left in a 76 × 76 rounded beige tile.
+- **Price: one block per page**, said once — "No hidden fees. No membership. With or without a
+  subscription.", the "Never charged" list ($0 membership, consultation, checkout fees, charge
+  if the doctor says no), three ways to buy, "Due today: $0" — without the same promise
+  repeated under every plan. Outside that block prices appear on product cards only (owner,
+  2026-12-10).
+- **"Help me choose"** ("What matters most to you?"): a block with answer buttons on every
+  category page, the answers written per category. On desktop it shares a screen with the
+  reviews; nothing else does.
+- **People and proof.** A person in frame about every second or third section, and early;
+  photographs from the paid stock library, never "too stock". Reviews come from the ready
+  component (page `✅ READY TO DEV`, section `5119:6289`): before / after as two separate
+  photographs with Before / After labels, natural and phone-like, the angle slightly different
+  between them; a review always carries the treatment plate; a review without photographs is
+  shorter (height by content, never stretched to its neighbour); the product thumbnail is 34
+  inside a 44 tile. Desktop: every review card 660 high; the quote of a review without
+  photographs in `Home/Quote · Desktop L` (40 / 44 Medium).
+- **Not said up front:** tests and the video visit are not in the first screen, the headings,
+  the steps or the buttons ("that might put people off"); the fact stays in the FAQ. Questions
+  and answers are never a "Straight answers" card of their own: they are FAQ rows. The FAQ is
+  short (TRT: eight), first the questions about whether Reboost suits the visitor, medication
+  questions after them.
+- **Rhythm.** Two or three sheets per category page, not one per section; breaks by a photo
+  background or a colour, "very neat and gentle", the page must not flicker. A green block
+  never runs into a gradient section: one of them gets a photograph behind it.
+- **Copy.** Mockups for the US site are in English. A heading speaks to the visitor's wish
+  ("What do you want back?"), not about visitors ("Two reasons men come here"). The WL
+  "After goal" step: the doctor helps keep the weight, never "we make a plan you can cancel",
+  which reads as a subscription for life. A doctor's reply to a side-effect report: caring,
+  interested, one or two sentences.
+- **Per category, so far.** TRT: two portraits with photographs, "My energy" (life as it was)
+  and "My strength" (the gym; open, §10); the lab-range scale stays at the bottom under the
+  steps; energy can be spoken about, never promised to everyone (the trial on ages 45–80, not
+  the one on 65+). Hair Loss: a soft tone, "Imagine not thinking about it.", no TRT-style
+  portraits; "How the two main treatments work" as three cards. Menopause: "to feel like
+  myself again" is the strong item and gets its own place.
+- **Desktop** is built from the current mobile, never from the old desktop; the owner's
+  corrected WL desktop is the base for the others. Hero 580 (Home: header + hero exactly one
+  screen, 96 + 804 at 1440 × 900, one row of five tiles: Weight loss large and four small);
+  points left and buttons right; trust in four columns; section headers 780 high with the
+  mobile's photographs, title 64, lead 20 in a 640 block; carousel headings 48; FAQ column 760;
+  subheads no wider than 440, lines balanced. Type floor: card labels 13; captions, legal,
+  names and caps labels 14; descriptions and prices 16.
+- **Home.** Each section pins and the next slides over it; the lower one scales to 90 % with
+  no blur (owner, 2026-12-10) and no band of body colour at its sides; a section is covered
+  only after it has scrolled fully into view; the "Tap the words" block keeps about 100 px of
+  its section below it and a hold of about 220 px of scroll; the FAQ scrolls normally after the
+  doctor block; the footer is revealed like a curtain under the last section. Every category
+  header has its own "Explore …" button.
+- **In the file.** A mockup sits next to its two checklists (as many items as there are, no
+  quota), their marks kept current; each category has one section "page · research ·
+  competitors" (TRT: `5933:13549`); a concept is made in a copy; superseded variants are
+  deleted; a new direction is a new variant beside the old one.
+
 ### Spacing between neighbours (`16-spacing.md`, rule v1.1, owner 2026-09-27/28)
 
 For `itemSpacing` in auto-layout this chapter wins over `05` §3. Pick the gap by **how the two
@@ -300,6 +385,23 @@ nothing; more than 5 text styles on one screen; an element "not from here".
 - Plan switch (`docs/plan-switch-motion.md`): compositor properties only, never `ease-in` on an
   entrance, never fade dark into white; reduced motion = instant swap + 200 ms copy fade; input
   locked during the transition.
+- **The public site (home, category pages) has its own register: production polish** —
+  "expensive, premium, no bells and whistles" (owner, 2026-10-18); "restrained" above describes
+  the product UI. One composed movement per block; nothing rotates, springs or bounces;
+  everything enters from below, never from the side; a bare fade on the hero is too little.
+  Approved values: hero tiles cascade in reading order with a 0.12 s step, each revealed by a
+  rounded mask from the bottom in about 1.5 s while its picture settles 115 % → 100 %; chips
+  and labels rise 10 px with a 0.06 s step; buttons opacity 0 → 1 with a 10 px rise in 0.7 s
+  (`power3.out`); step cards rise from below while their pictures scale 1.5 → 1 over 2 s;
+  answer chips appear one by one (about 0.38 s apart); a background photograph grows 1 → 1.09
+  over 4.5 s; category photographs parallax ± 100 px; products replace a photograph by a plain
+  fade, no blur, no scale; on hover a product rotates and lifts 5 %, its video preloaded so
+  nothing flashes. Product cards, review cards, the video strip and FAQ rows do not animate in
+  (2026-11-09). Text inside a card is not animated: the card moves whole. A long sequence
+  starts from a trigger (the section 20 % above the bottom edge) and is not scrubbed by scroll
+  (it lagged on iPhone). A wheel or a strip slows without a step. Motion that exists in Figma is
+  ported from its component, not re-invented. The one licence: the pill's "heartbeat" rings
+  may spring.
 
 ## 8. Tolerated exceptions (summary)
 
@@ -365,6 +467,25 @@ rule or the universal one:
   and 1240 only.
 - The maps are on the reboost-ds branch `claude/figma-storybook-map` (pushed 2026-12-08), not merged into
   `main` yet: `source.json` records a commit of that branch.
+
+**The public site (§5 · The public site, §7):**
+
+- None of it is in the handbook (`05-design-rules.md`, `15-pattern-library.md`, the doctrine's
+  "no decorative 'wow' motion"): the handbook needs a chapter for the public site and its
+  motion register. Until then this layer is the only record.
+- Open, owner 2026-12-10 "decide later": the TRT portrait "My strength" (the gym) against the
+  product guide's ban on muscles and sport for TRT. The owner asked for the portrait and
+  approved the page with it; the wording awaits legal review.
+- `Home/Quote · Desktop L` exists only in the home file, not in the UI Kit (hard rule 1); caps
+  labels at 14 on desktop have no kit style.
+- The category research (`docs/category-research/`, `deep-pass-method.md`) is not on GitHub:
+  the build sessions name the reboost-ds branch `category-pages-handoff-2026-11`, and on
+  2026-12-10 the repository had neither that branch nor the folder on `main`. It exists only on
+  the owner's machine until it is pushed.
+- Unanswered in the sessions: the trust-strip variant; the Support block variant; a Start
+  button on the ED cards; front renders for Sermorelin Troche, Sildenafil + Tadalafil Troche,
+  Foundayo Pill and Wegovy Pill; medical review of the ED carousel leads; the questions Q1–Q11
+  of the Weight Loss questionnaire review (REB-372).
 
 **Inside the product:**
 
